@@ -1,31 +1,31 @@
 {
  "log_period": [
   "2026-09-11T18:20:15.000Z",
-  "2026-12-02T07:30:15.000Z"
+  "2026-12-02T12:30:15.000Z"
  ],
  "live_demo_period": [
   "2026-09-18T04:25:15.000Z",
-  "2026-12-02T07:30:15.000Z"
+  "2026-12-02T12:30:15.000Z"
  ],
- "ticks": 21278,
- "decisions": 3000,
+ "ticks": 21338,
+ "decisions": 3027,
  "verdicts": {
-  "NO_ACTION": 2825,
+  "NO_ACTION": 2851,
   "VETO": 16,
-  "PASS": 159
+  "PASS": 160
  },
- "orders_filled": 169,
+ "orders_filled": 170,
  "round_trips": 72,
  "winning_trips": 26,
  "win_rate_pct": 36.11,
  "net_pnl_closed_usdt": -185.7697,
- "fees_usdt": 133.7162,
- "turnover_usdt": 222860.33,
+ "fees_usdt": 134.6148,
+ "turnover_usdt": 224357.95,
  "equity_start_live": 49953.0411,
- "equity_end_live": 49652.8863,
+ "equity_end_live": 49664.058,
  "max_drawdown_pct_live": -1.3177,
- "sharpe_annualised_live": -1.6697,
+ "sharpe_annualised_live": -1.6098,
  "sharpe_observation_days": 75,
- "daily_return_mean_pct": -0.0077,
- "daily_return_stdev_pct": 0.07323
+ "daily_return_mean_pct": -0.0074,
+ "daily_return_stdev_pct": 0.07299
 }
