@@ -1,6 +1,6 @@
 {
   "risk": {
-    "consecutive_losses": 1,
+    "consecutive_losses": 2,
     "last_trade_at": {
       "NDX100USDT": "2026-11-27T10:35:15.000Z",
       "TSLAUSDT": "2026-11-23T13:05:15.000Z",
@@ -24,22 +24,8 @@
     "cost_usd": 0.0,
     "calls_closed": 8
   },
-  "positions_last_tick": {
-    "NVDAUSDT": {
-      "side": "long",
-      "qty": 9.52
-    }
-  },
+  "positions_last_tick": {},
   "recent_closed": [
-    {
-      "symbol": "NVDAUSDT",
-      "side": "short",
-      "pnl": 2.79521604,
-      "pnl_source": "position_history",
-      "closed_by": "agent",
-      "reason": "model_decision",
-      "detected_at": "2026-11-27T12:15:15.000Z"
-    },
     {
       "symbol": "NDX100USDT",
       "side": "long",
@@ -66,41 +52,45 @@
       "closed_by": "agent",
       "reason": "model_decision",
       "detected_at": "2026-12-01T00:40:15.000Z"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "side": "long",
+      "pnl": -41.56632806,
+      "pnl_source": "position_history",
+      "closed_by": "exchange_or_external",
+      "reason": "no agent order: exchange stop, exchange take-profit, liquidation, or a manual close",
+      "detected_at": "2026-12-02T03:15:15.000Z"
     }
   ],
   "last_session": "closed",
-  "position_reviews": {
-    "NVDAUSDT": {
-      "last_at": "2026-12-01T23:00:15.000Z",
-      "band": 0
-    }
-  },
+  "position_reviews": {},
   "event_last": {
-    "volume_spike|METAUSDT": "2026-12-01T22:40:15.000Z",
-    "range_expansion|AMZNUSDT": "2026-12-01T12:05:15.000Z",
-    "volume_spike|AMZNUSDT": "2026-12-02T02:15:15.000Z",
-    "volume_spike|GOOGLUSDT": "2026-12-02T02:20:15.000Z",
+    "volume_spike|METAUSDT": "2026-12-02T07:15:15.000Z",
+    "range_expansion|AMZNUSDT": "2026-12-02T04:50:15.000Z",
+    "volume_spike|AMZNUSDT": "2026-12-02T06:10:15.000Z",
+    "volume_spike|GOOGLUSDT": "2026-12-02T06:35:15.000Z",
     "us_regular_open|None": "2026-12-01T14:30:15.000Z",
     "price_move|MSTRUSDT": "2026-12-01T22:45:15.000Z",
-    "price_move|CRCLUSDT": "2026-12-01T22:45:15.000Z",
+    "price_move|CRCLUSDT": "2026-12-02T03:35:15.000Z",
     "us_regular_close|None": "2026-12-01T21:00:15.000Z",
-    "volume_spike|SP500USDT": "2026-12-02T02:20:15.000Z",
+    "volume_spike|SP500USDT": "2026-12-02T06:35:15.000Z",
     "volume_spike|MSTRUSDT": "2026-12-01T22:40:15.000Z",
-    "volume_spike|HOODUSDT": "2026-12-02T02:20:15.000Z",
+    "volume_spike|HOODUSDT": "2026-12-02T03:20:15.000Z",
     "volume_spike|COINUSDT": "2026-12-02T01:00:15.000Z",
     "price_move|HOODUSDT": "2026-12-01T22:55:15.000Z",
     "range_expansion|HOODUSDT": "2026-12-01T14:30:15.000Z",
-    "range_expansion|GOOGLUSDT": "2026-12-01T21:00:15.000Z",
-    "range_expansion|SP500USDT": "2026-12-02T02:20:15.000Z",
-    "volume_spike|TSLAUSDT": "2026-12-01T22:05:15.000Z",
-    "range_expansion|AAPLUSDT": "2026-12-01T14:30:15.000Z",
-    "volume_spike|AAPLUSDT": "2026-12-01T22:30:15.000Z",
+    "range_expansion|GOOGLUSDT": "2026-12-02T03:30:15.000Z",
+    "range_expansion|SP500USDT": "2026-12-02T05:50:15.000Z",
+    "volume_spike|TSLAUSDT": "2026-12-02T06:35:15.000Z",
+    "range_expansion|AAPLUSDT": "2026-12-02T06:05:15.000Z",
+    "volume_spike|AAPLUSDT": "2026-12-02T07:20:15.000Z",
     "price_move|GOOGLUSDT": "2026-12-01T14:50:15.000Z",
-    "volume_spike|CRCLUSDT": "2026-12-01T22:40:15.000Z",
-    "range_expansion|NDX100USDT": "2026-12-02T02:15:15.000Z",
-    "volume_spike|NDX100USDT": "2026-12-02T02:05:15.000Z",
-    "volume_spike|NVDAUSDT": "2026-12-01T20:55:15.000Z",
-    "range_expansion|METAUSDT": "2026-12-01T12:05:15.000Z",
+    "volume_spike|CRCLUSDT": "2026-12-02T06:25:15.000Z",
+    "range_expansion|NDX100USDT": "2026-12-02T07:15:15.000Z",
+    "volume_spike|NDX100USDT": "2026-12-02T07:05:15.000Z",
+    "volume_spike|NVDAUSDT": "2026-12-02T02:50:15.000Z",
+    "range_expansion|METAUSDT": "2026-12-02T03:00:15.000Z",
     "range_expansion|TSLAUSDT": "2026-12-01T20:50:15.000Z",
     "price_move|COINUSDT": "2026-12-01T22:45:15.000Z",
     "range_expansion|NVDAUSDT": "2026-12-01T10:05:15.000Z",
@@ -111,13 +101,13 @@
     "price_move|TSLAUSDT": "2026-12-01T16:05:15.000Z",
     "price_move|AMZNUSDT": "2026-12-01T17:50:15.000Z",
     "position_review|SP500USDT": "2026-11-18T09:50:15.000Z",
-    "price_move|NVDAUSDT": "2026-12-01T21:20:15.000Z",
+    "price_move|NVDAUSDT": "2026-12-02T02:55:15.000Z",
     "position_review|METAUSDT": "2026-11-30T07:10:15.000Z",
     "position_review|NDX100USDT": "2026-11-30T07:15:15.000Z",
     "price_move|AAPLUSDT": "2026-11-25T14:45:15.000Z",
     "position_review|AAPLUSDT": "2026-11-14T16:55:15.000Z",
     "position_review|TSLAUSDT": "2026-11-23T14:20:15.000Z",
-    "position_review|NVDAUSDT": "2026-12-01T23:00:15.000Z",
+    "position_review|NVDAUSDT": "2026-12-02T02:50:15.000Z",
     "position_review|GOOGLUSDT": "2026-11-19T14:40:15.000Z",
     "price_move|NDX100USDT": "2026-11-27T14:35:15.000Z",
     "position_review|AMZNUSDT": "2026-11-24T07:20:15.000Z",
@@ -161,45 +151,10 @@
       "execution_status": null
     }
   ],
-  "last_log_commit_at": "2026-12-02T01:35:26.205Z",
+  "last_log_commit_at": "2026-12-02T07:00:17.882Z",
   "closes_sent": {},
   "macro_fired": [],
   "news_seen": [
-    "3105d9587803",
-    "86215df9adcd",
-    "167738f5f1be",
-    "43059477e430",
-    "a9dc66083aa8",
-    "0623f0a4811c",
-    "9f48d62c2435",
-    "f180f871bfb0",
-    "0b0d849c3354",
-    "a98295dfa262",
-    "204de6edb9b1",
-    "63b17c24eb0d",
-    "5d48d0942634",
-    "7584a90e4e78",
-    "cbd728d56d6f",
-    "7f86e013af3e",
-    "0277cd23a85e",
-    "1cbd50574709",
-    "0540324ee3cd",
-    "2c3dac57e745",
-    "13d8123ba740",
-    "91ef56ae278c",
-    "98dfeb33daa0",
-    "60cc02560e08",
-    "e4e9b0d5ce59",
-    "3ae40f73843d",
-    "a9a5d4010b40",
-    "14dbe83bf157",
-    "a9ed4661fb70",
-    "ed693dd2bcc3",
-    "df62b0bbf545",
-    "f2c5def433b3",
-    "53c3a693db2b",
-    "08bf7d551cea",
-    "029149b30e3e",
     "061c09a80917",
     "baf21d44921f",
     "bcf202d80922",
@@ -964,10 +919,732 @@
     "353341a19f1d",
     "c484bde53612",
     "8eef84724c91",
-    "1866cfb0df7b"
+    "1866cfb0df7b",
+    "41506d2f641c",
+    "6c9d07816b48",
+    "1964cfc9143e",
+    "8861c7fd427f",
+    "3c77f8332f2d",
+    "fffc8fdefa7d",
+    "6b24ce494bbe",
+    "d999f2c67d36",
+    "654058065e60",
+    "6ac969ec7a98",
+    "0c25b7a1535b",
+    "f4f37cafcc24",
+    "7f2a37715bce",
+    "3a8dcac8c2f7",
+    "bc996dec2b60",
+    "ea5097acb51f",
+    "a91322b4ab39",
+    "f0b18588deae",
+    "bc181b2ef516",
+    "42320e620120",
+    "9c8aa3fb67b5",
+    "159bc06d11e7",
+    "bf77a831790d",
+    "bc7e19c33347",
+    "d17c8c550edf",
+    "7fed93da4873",
+    "9b669f3c153b",
+    "88423e82b034",
+    "78a75f1c04ac",
+    "161f541236ab",
+    "beb40c693bae",
+    "f05dad7a2b61",
+    "0236b974b9c7",
+    "166446191d7e",
+    "a0d7438e2f8a"
   ],
   "news_wakes": [
-    "2026-12-02T02:30:15.000112+00:00"
+    "2026-12-02T06:55:15.000126+00:00",
+    "2026-12-02T06:55:15.000126+00:00"
   ],
-  "news_pending": []
+  "news_pending": [
+    {
+      "id": "evt-news-METAUSDT-1964cfc9143e",
+      "type": "news",
+      "symbol": "METAUSDT",
+      "received_at": "2026-12-02T03:20:15.000Z",
+      "source_ts": "2026-12-02T03:15:50.000Z",
+      "session": "closed",
+      "summary": "META news (TipRanks): Meta Health Receives SGX-ST Listing and Quotation Notice for Proposed Share Issues",
+      "payload": {
+        "headline": "Meta Health Receives SGX-ST Listing and Quotation Notice for Proposed Share Issues",
+        "publisher": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjlvZGlYNGJkWE1xVHIyZ2VmbndDQXgzYVk2RllPTzk4NlF3bURDaTJRVzZKbnpoYnl3MVRfcTNJNEh4endRUFBjNjdUdTV4U1d6Qy1Sb0YySVk3Z3Q4TE1ZNFc2TzRKcnNHUUVKcXIzc1EtV2lpeXBSdklxZ3pwSVFIeFBoTmF1NTREUjFUaXRoTl9rU1FzNVpOSGxlRG1XbmxJbjB5Qm9ROUJEQXd0YnU5MUpPWFBhQkxfTVFGU0YwMG5WQVFxVXVBZ0JkTGs?oc=5",
+        "feed": "google_news:METAUSDT",
+        "published_at": "2026-12-02T03:15:50.000Z",
+        "age_minutes": 4.4,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-6c9d07816b48",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T03:20:15.000Z",
+      "source_ts": "2026-12-02T03:13:00.000Z",
+      "session": "closed",
+      "summary": "TSLA news (The Motley Fool): Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+      "payload": {
+        "headline": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMml2N25TbE02Z05feDNfczEwLUNDUk1KaHcyU3BWMENmQzI0aWQwbnhFODRtN1psUzE3aURhSUtOQVQ3dlFaSWFFWGNvU1RmNzc4b2J3Tlh3dzBySjM0TGRGMnY3VUdCcGlCUkJCaHFtYzhLU0dtbENzR0d3Z0JubzNZX0JEdWVRQktSbUdzc1FCU1pONWJvVTRZbEh4RWc?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T03:13:00.000Z",
+        "age_minutes": 7.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-41506d2f641c",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T03:20:15.000Z",
+      "source_ts": "2026-12-02T03:00:47.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Benzinga): Tim Scott Presses Howard Lutnick to Testify on Nvidia - NVIDIA (NASDAQ:NVDA)",
+      "payload": {
+        "headline": "Tim Scott Presses Howard Lutnick to Testify on Nvidia - NVIDIA (NASDAQ:NVDA)",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQVVWX21oZDl5dHNwUDVfT24tOEQzUHhsVHRUbzFuUldxYUxCZ2o2MVFEYk1fQmwzZ3BXdGtqcmJsQkZHTUNzTHhMUGxOZDdibFhJcVhZbHd3RDNwNjBSVjBCWjlSWFozd3JIM2p4SWpQZnBTeFZkZzRKTUNYdUlEcUNWYi1YcXRlTWJnX0RtSDVsVWplLTF2Mzg3Yk1xbVMxNzNkU3V0dGl4c2ZKRGlaanF2ZUtGUGc?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T03:00:47.000Z",
+        "age_minutes": 19.5,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-3c77f8332f2d",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T03:35:15.000Z",
+      "source_ts": "2026-12-02T03:34:41.000Z",
+      "session": "closed",
+      "summary": "TSLA news (Pluang): The author favors Rocket Lab over Tesla and Spa...",
+      "payload": {
+        "headline": "The author favors Rocket Lab over Tesla and Spa...",
+        "publisher": "Pluang",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcG1EZ09fVzQ0YjFmT25iSHlTUTJPU1Bic1BOMjhITHlLai1fOGViRFJqMVVNbVo1YXZVZHBiWllzSWxucnNIdlNEOU5CdjkxSTktYW9GQU1PRGR5emJHQ1pESWh4dUtmcTU2a1RSdXk3b3BucmpIMjdLU3B3WklxRkxlcUhrQQ?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T03:34:41.000Z",
+        "age_minutes": 0.6,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-fffc8fdefa7d",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T03:35:15.000Z",
+      "source_ts": "2026-12-02T03:30:00.000Z",
+      "session": "closed",
+      "summary": "AMZN news (The Motley Fool): Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+      "payload": {
+        "headline": "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON01LQ0dSclB6S0pnTHV0WlNnbGVPMzBDb3plQ2JKYWRPYUFCdDRHNzQwZWt6MTVHakZXakNxZ25Yc2lfU1BMWUNaUkpKOE1LY2lJOEdLdWhfUGU4WGM5M1oyUlZYcXhsbVl0dk9SSm1tZlB6dUNPNlpxMzNCMzkwY3RMNVdpbTdRclBsdmtpSWcwbXhsSEpoNVFSRFk5V1N2VHBZNDRfWHh1MURW?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T03:30:00.000Z",
+        "age_minutes": 5.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-6b24ce494bbe",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T03:40:15.000Z",
+      "source_ts": "2026-12-02T03:38:58.000Z",
+      "session": "closed",
+      "summary": "NVDA news (The Handbasket): Affairs shattered Huang\u2019s \u2018cult of personality\u2019 within Nvidia, current employees say",
+      "payload": {
+        "headline": "Affairs shattered Huang\u2019s \u2018cult of personality\u2019 within Nvidia, current employees say",
+        "publisher": "The Handbasket",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNDZSb3VzT2NHSUtJMnZRTjBISTJaLWR5VFI3ZTZ2QkZjS3g3UGhWY1VhcDNfTmRpRENMbUtyTm5odmp1ZnVLeHJSWHAwVXZrSjFfODNYbEJVVlRSdUtGd2xYc0lMMzhlX3ppcWpWajVSVkF5bHRCelZPZkVscEs3ZEhxMUdhSWlY?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T03:38:58.000Z",
+        "age_minutes": 1.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-METAUSDT-d999f2c67d36",
+      "type": "news",
+      "symbol": "METAUSDT",
+      "received_at": "2026-12-02T03:50:15.000Z",
+      "source_ts": "2026-12-02T03:48:01.000Z",
+      "session": "closed",
+      "summary": "META news (TipRanks): SET Temporarily Posts P Sign on META Under Auto Pause",
+      "payload": {
+        "headline": "SET Temporarily Posts P Sign on META Under Auto Pause",
+        "publisher": "TipRanks",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmU5T05sVmdfVkdNSTlmaWRQQ0JObEZHb0dsOUhhQVRNYUEyUUNqbGd2d3ZvZDhWdmZqWlRGcHZ0OTBGZkcwb01CMkZrWkI2WWtLWDJVUTJyWEFXR0FTbG9idWozSFVBOXdoZ2N0a3pRR3dvSkV4WGJ2M0pUYXNtSW1SM1pLdTk0UXJHYWNfSnkwZzB6ZXppakItbS1PV2lzbVBpeVkzRlA?oc=5",
+        "feed": "google_news:METAUSDT",
+        "published_at": "2026-12-02T03:48:01.000Z",
+        "age_minutes": 2.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-654058065e60",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T04:00:15.000Z",
+      "source_ts": "2026-12-02T03:43:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Investor's Business Daily): Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "payload": {
+        "headline": "Dow Jones Futures: Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+        "publisher": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T03:43:00.000Z",
+        "age_minutes": 17.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-6ac969ec7a98",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T04:05:15.000Z",
+      "source_ts": "2026-12-02T03:38:00.000Z",
+      "session": "closed",
+      "summary": "AMZN news (Yahoo Finance): Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+      "payload": {
+        "headline": "Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHhuUkZMdmNqbWxNQV9LZFMwbkF1RHBGUTB0ZVNOdzM2eGk5OFFKTU5Za1VSQThxR1RwSVg5VjBEMExUSHdKbVJsTWdRM2xjYTZUTFVhRXVzSVQtTE5ZUTg3VDlaLWg1ZTVrcWRWdVV0akFJcUtZRDF6YVN1MWtXNVhQSFF4UWFpR3hSSjBSVS1yRVRKQzBzWm1HbXBvZw?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T03:38:00.000Z",
+        "age_minutes": 27.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-0c25b7a1535b",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T04:20:15.000Z",
+      "source_ts": "2026-12-02T04:07:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Investor's Business Daily): Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96",
+      "payload": {
+        "headline": "Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Dies At 96",
+        "publisher": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T04:07:00.000Z",
+        "age_minutes": 13.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-f4f37cafcc24",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T04:35:15.000Z",
+      "source_ts": "2026-12-02T04:26:01.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Benzinga): John Thune Urges Jensen Huang to Be Transparent on Nvidia Chips - NVIDIA (NASDAQ:NVDA)",
+      "payload": {
+        "headline": "John Thune Urges Jensen Huang to Be Transparent on Nvidia Chips - NVIDIA (NASDAQ:NVDA)",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSy1UWXMyVDFyWkc4bVFXaHFWTkdTN3gxQmYwXzFsY1BRVDdJMHo2V3FYY2p2Q2JVVkFNTFZhQ29wU29Ic3haVm5HT3UteFlRVms0eFRIN3lMMHR5TGRjUFY2aXl2bm93Y2RuUFVJbVdXaElSWnFkeXRtZXh1TmRrSUhEMy1jd244T0hGeHdMWFJxX2k0aEJ2UDBGcjctaHhndnNKYVhwSFZhaHZuVjQ3VG5EZ2dXbFh1SWYzYXEwenFZeFVHTVE?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T04:26:01.000Z",
+        "age_minutes": 9.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-3a8dcac8c2f7",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T04:40:15.000Z",
+      "source_ts": "2026-12-02T04:35:12.000Z",
+      "session": "closed",
+      "summary": "AMZN news (FXLeaders): AMZN Stock Resumes Uptrend as Amazon AWS Challenges Microsoft on Lower Costs With New Ergo Model, Custom Chips and Office Tools",
+      "payload": {
+        "headline": "AMZN Stock Resumes Uptrend as Amazon AWS Challenges Microsoft on Lower Costs With New Ergo Model, Custom Chips and Office Tools",
+        "publisher": "FXLeaders",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZzNYdnR0QmstNE01bDZldXVfcW50LUJRN1NJamxscUVvTzNPWW84Z05Sb01TS3ZOU3dMZnVNZng5RHZXU0VaMGtuSUhxQlQxdDlSMkhyNDJXNjVhMVJ2akw2VC1lemVoWloyYUFmbkJyS0NSU2lZdHhpeUJnNTNPQ1poM2FtZ0E1TTZnUGNfYkYxTHFDUDIyVU03VVBwY01ZVEZBMnZscHZzQm5fZzgyZ1VHMWFjSnoxUDByb0V5eDRzZjNPMjFFaHJLLXpuYWVUSWc2U0QyM0NVN1lnLVVycENxNmU4ZXNHTW96ZUZGTTZ5QTBRME8tcGg0aDhfdw?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T04:35:12.000Z",
+        "age_minutes": 5.1,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-7f2a37715bce",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T04:40:15.000Z",
+      "source_ts": "2026-12-02T04:26:41.000Z",
+      "session": "closed",
+      "summary": "TSLA news (Benzinga): Tesla SpaceX Merger: Gary Black Says There\u2019s Only One Deal That Makes Mathematical Sense",
+      "payload": {
+        "headline": "Tesla SpaceX Merger: Gary Black Says There\u2019s Only One Deal That Makes Mathematical Sense",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVo0YU9uSjctVndPMS1SNTlhZ0hwUHVtdUpQT3pYb29rRHBaemVuQ3d4WTNGX3FzSndPb2ZIVGxUM2VyRjZsRGVDajFFYUJRVks2blV2NExpVnRmc1BnaFM2Y3oyZWJDNFZrWjdVVGh5eTM2d3RzWVp0QXNsUTRhdmFvMHhZV2RyRnRKS1ktbWtBSkFIbkRfZkJGWFo1WmNoRHdVX0pvaDVGYkxscXVzYjN4SndOR2prbnRROWhJWFJETll6Z1E?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T04:26:41.000Z",
+        "age_minutes": 13.6,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-a91322b4ab39",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T04:50:15.000Z",
+      "source_ts": "2026-12-02T04:43:03.000Z",
+      "session": "closed",
+      "summary": "AMZN news (Benzinga): Jeff Bezos Says People Are \u2018Sleeping\u2019 On Amazon\u2019s Chip Business as New Open-Weight AI Model Takes Aim At",
+      "payload": {
+        "headline": "Jeff Bezos Says People Are \u2018Sleeping\u2019 On Amazon\u2019s Chip Business as New Open-Weight AI Model Takes Aim At",
+        "publisher": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnA3T2gzWkZJR1pMeUtJVjlWQlZyNUxPTHBwcjZjdkcwb0FiSXA5UDRmX3FObWRwdEQxSDB6SkFRb0lzZ1NHWWdjYXRnX04wb2FjdGcyYUwtTngwMVZsQnZ1ckVGVEhCcGFpVDJPZkNKbGpHUVFHX2ZaSkN1Mk1XaTdEWGJ4V1k1UGc?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T04:43:03.000Z",
+        "age_minutes": 7.2,
+        "held_position": false,
+        "market_confirmation": [
+          "AMZNUSDT 5m range 3.5x its 45-candle average",
+          "AMZNUSDT 5m volume 10.9x median"
+        ],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-bc996dec2b60",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T04:50:15.000Z",
+      "source_ts": "2026-12-02T04:41:15.000Z",
+      "session": "closed",
+      "summary": "TSLA news (TIKR.com): Gary Black Warns Self-Driving Is Becoming \u201cMore of a Commodity.\u201d That\u2019s a Problem for Tesla\u2019s 194x P/E",
+      "payload": {
+        "headline": "Gary Black Warns Self-Driving Is Becoming \u201cMore of a Commodity.\u201d That\u2019s a Problem for Tesla\u2019s 194x P/E",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1pPTGhlbW90czNWWjMyZVFLM2NLdW5ENFQ2RXVhZmw5QmJrRldoLTRQUDhUU0VEV0NvQkd0Y2xidGhXT0RIb2VNZ1FDeGpJREN3Y01CcmNZMWhQVlVueDI1S1Q5azFYbGtvSU9Ubkp4dGxuZFhpVmROWFlFM1psTjJ0TnlDbUUxal9jUk1sUlNUeVhGZUNZcXhCVXdwSjA2M1FtdzFaVU1JZWFYVE5ra1BQYVFKa0RqME5USHc1eDU?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T04:41:15.000Z",
+        "age_minutes": 9.0,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-ea5097acb51f",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-02T04:50:15.000Z",
+      "source_ts": "2026-12-02T04:41:15.000Z",
+      "session": "closed",
+      "summary": "AAPL news (TIKR.com): Scott Galloway Says \u201cthe Biggest Winner With AI Has Been\u201d Apple. Its Cash Flow Shows Why",
+      "payload": {
+        "headline": "Scott Galloway Says \u201cthe Biggest Winner With AI Has Been\u201d Apple. Its Cash Flow Shows Why",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2x5QTJQc2hTbkhBTjEzWnMxUE4tZFlzcXZlS0lJbVB2d0cyYVBlb1BkVTNLb2dZMVpUYWduMXhMY3JvZmhPQ29sbzdQNWQxck5CcVRnZkNPN0ZUcUZWSmV2d1ZwS2VMTl9tajdtb19fUk84TEJxa3NsN1FNa0RNaDE2OURTc3U1NzVyazc4U0w4Y19yNHVGV0FUY1VOak5EQmdkT3FWRXYzUW5Lc2hRZw?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-02T04:41:15.000Z",
+        "age_minutes": 9.0,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-f0b18588deae",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T04:55:15.000Z",
+      "source_ts": "2026-12-02T04:47:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (The Motley Fool): Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+      "payload": {
+        "headline": "Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company?",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTllJZE52XzJla3IwQ2xodWQwOHVPNktkdjFlRlp6LVliYzBrbVc3Qk1XWkZPVms3aWZnVXBEb3hPSjlZdjc1LV82NENkQ3g3b1p3UTBIdVhZWVA5b2tWWHZDaFl1RExaS1d6Yi16SmlCMzRKVUpHb0lsWjR1cTVPOG5UbDBILVRyLW84bWp5bUtEOGU5eVZocGV4cG41MXd1VU5zQzV6MGpxOW9MN1hremZKSGlibmliWTUzcG5kNA?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T04:47:00.000Z",
+        "age_minutes": 8.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-bc181b2ef516",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T04:55:15.000Z",
+      "source_ts": "2026-12-02T04:41:15.000Z",
+      "session": "closed",
+      "summary": "AMZN news (TIKR.com): The FCC Rejected Amazon Leo\u2019s Bid to Block SpaceX\u2019s Starmind. That\u2019s a Two-Front Problem for Amazon",
+      "payload": {
+        "headline": "The FCC Rejected Amazon Leo\u2019s Bid to Block SpaceX\u2019s Starmind. That\u2019s a Two-Front Problem for Amazon",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2l2QzFjb0VOZmE3YUxSZHBjZmRNeHhzSGRaTV9jX2tuOW5iRGMzS3praWk5MW9vdTNGNDNTcXhQT3JfdExLdEhRVnhIRlhMMkw3Vy1kblA5bkpFV0FKNlRfVUJZelVMcVB0WjFOb0JZZUZhNnh3Y3E5R3hBYlJENTZWN3A4T2JKby1iQkhHRFpfYzNMVjJETUllWVl3Qm4xcnVjVFhkamU0UU5NWWl5LU9RZTlibzltUjJlbmx3?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T04:41:15.000Z",
+        "age_minutes": 14.0,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-42320e620120",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T05:00:15.000Z",
+      "source_ts": "2026-12-02T04:41:15.000Z",
+      "session": "closed",
+      "summary": "TSLA news (TIKR.com): Musk Says FSD V15\u2019s Leap Is \u201c25 Times,\u201d Not 25%. Tesla\u2019s Robotaxi Rivals Should Pay Attention",
+      "payload": {
+        "headline": "Musk Says FSD V15\u2019s Leap Is \u201c25 Times,\u201d Not 25%. Tesla\u2019s Robotaxi Rivals Should Pay Attention",
+        "publisher": "TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDQyNzgxeFIxcmRubVV1azN3LV9Malc3X3Y5ZzFSZUF0Qy1xRUhhWkRfQ0tHR1ZQTjdXY3dXRUlZd3lHOERJQ0pQZ0ZSUHBsbXN1Qy0wWjJ4a2dEU1VPWE13R2tLNTRlVEV5a2FFdkhPT0Y0QlZmTFhDVXp6Snk1aUtFaGF2NVpGSXlfa3hRZUMzc1k3SnJGM19EeC1DSmNpUWFhLXpjdlNSd3BuUjYyNXBR?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T04:41:15.000Z",
+        "age_minutes": 19.0,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-9c8aa3fb67b5",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T05:05:15.000Z",
+      "source_ts": "2026-12-02T04:49:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (CoinDesk): BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "payload": {
+        "headline": "BTC price news: Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+        "publisher": "CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLUl6dGRKc0o0cUdOcnJUdWlIZ0ltWkxQWG84aWdWckV2WVJpY053OW9PNnRzbE94MFhBaU52X3JPcHZxM3dXWUJGWElwb21QVGNja0ExZUQ0Q2Jjc2REYXZraEdCM3JlZ0lnY0hUdnFuelJ5NlU4QXNLMkVkVjEycGc4ZnVKd0x4blF5a3c5NU5aZFpUTTF6SGFWVnpmWV9BZTdJMXZIcy1fSlpxYk5pbDFZZEVudEt1YUE?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T04:49:00.000Z",
+        "age_minutes": 16.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-159bc06d11e7",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T05:10:15.000Z",
+      "source_ts": "2026-12-02T05:05:39.000Z",
+      "session": "closed",
+      "summary": "TSLA news (shattered.io): Tesla SpaceX Merger: Black Cites 191x vs 32x P/E",
+      "payload": {
+        "headline": "Tesla SpaceX Merger: Black Cites 191x vs 32x P/E",
+        "publisher": "shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWlRFckxyQUI4VnhvSzFiaTUxNGctR0FIb2R4VXJHRzJMMzJQSWk2WXBCckRVRXIyaUNfbTFXLThSQU9RRE91bDM1R3d2WWo4NzVndWdQYnlGTGYwYlhnV19rZjNfWUtERkt1VU52WWVZRUFEcmxyV3VtTkJaRlZrMWZkNEJ3aFRVNm1R?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T05:05:39.000Z",
+        "age_minutes": 4.6,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-bf77a831790d",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-02T05:10:15.000Z",
+      "source_ts": "2026-12-02T04:57:00.000Z",
+      "session": "closed",
+      "summary": "AAPL news (The Times of India): Tim Cook remembers how Warren Buffett believed in Apple when no one did, invested ...",
+      "payload": {
+        "headline": "Tim Cook remembers how Warren Buffett believed in Apple when no one did, invested ...",
+        "publisher": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWnBkWUp4LXR1QVA2dEdWbDhWUkFjYWVwd0JDTGZxNHNETzh2UGhBVW1UTTdLNVZ0aG9nYmo3TlNZUlhsSzNfZ3hvcXNVNzFQZmZKZWpSS2NXSGRVUTBwSXNjazFoZDhZMnNlRXBla0dvY2RCdnhEY09KcGhySFI5UldFNmh0eEJLS1V5bTE3LXJNdDkxYTZGNXFLTEdVbDlEZ2pjdDZfb0wzMmdKQ2R4b2dYbDM1TFktZlcwS1Z2azZNc1dMdXUxQkU0c3Q3cTRUUVRwX0ZINll0M0I1M1F3d3RiSTRSeGU1M25uaEpOY200dldLUnVv0gH8AUFVX3lxTFBXYjZCbzBCYzhOUENzcXN6U0czbGRRZGtrcVVwU3MtbHZKaXB3QVJNZnBoOV9qOTlydEdMWVpSVzNxZGZ0c1Z5M2tuMEJONFNmMnJoMmJGYXpnVXRVZnh5cGZSaHh0TUFZUXpNZDVVUTlQTTBaMjVKc25CZ3JhMU92ZEUtSkpsTWVnN1VPUnpJWXJsQlVHR2wwUU44X3JKeHFrbjY3OWxVbkpfaTNfa0JRQnFPeHlXQ3dFQzRpMXpZb215aTctWlUwcE5jZGNuWEFWUGw0bWJRWGVKOE4wUEstZXlPeURJRGtvNE5YU2g3QlJCMTE1T3p1MVNkNQ?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-02T04:57:00.000Z",
+        "age_minutes": 13.3,
+        "held_position": false,
+        "market_confirmation": [
+          "AAPLUSDT 5m volume 17.8x median"
+        ],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-bc7e19c33347",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T05:35:15.000Z",
+      "source_ts": "2026-12-02T05:30:02.000Z",
+      "session": "closed",
+      "summary": "AMZN news (The Motley Fool): Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
+      "payload": {
+        "headline": "Amazon's Holiday Quarter Could Be Its Biggest Ever. Here's Why I'd Buy the Stock Before 2027.",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMzBnZF9reFJfSFFEbDdrcmJvT2hxOE1QWVd4a3BQeEpPNS1TUUNya3lEYUU2eTk2LWxLbFc3aDNYQnFEMGY5ZjUzRGtXMDFPV2ViY0tiRTZLcUJBRW55cjhzc0J6V1RyWXhJcDd0RHFvcHV0S1NCb2VzdnJSb2s3Q1ZxXzZfT3ZDQ29lc3hCRWtlam81NnhsMTA1V2h0bEMzTFBBdHo4QlhST1hrcHU0anh4eGoyN0FVa3RzdGhocnI4ZGk4MU1wVVNZdTNvWkE?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T05:30:02.000Z",
+        "age_minutes": 5.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-7fed93da4873",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-02T05:55:15.000Z",
+      "source_ts": "2026-12-02T05:41:02.000Z",
+      "session": "closed",
+      "summary": "AAPL news (JournalArta): apple stock falls to $351.19 as S&P 500 advances",
+      "payload": {
+        "headline": "apple stock falls to $351.19 as S&P 500 advances",
+        "publisher": "JournalArta",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUFlUzBtSVRrWTctWFRwbzVtZ0cyeHpFX0hLRWg2TXloU0JBM1pPYl8yUUo0S2dwc05xRGVZMk53QmFoZFVoMmRnYTA2ZEJTcm5UMGZYTFJ3NXZkQjh1cnFNZS1WRXRmRHVnOG55NVNqaTcwTVpQaWEzSmpkN3lxbXg1N3h1Uk1SRlRoVzZzczlGMG8?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-02T05:41:02.000Z",
+        "age_minutes": 14.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-d17c8c550edf",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T05:55:15.000Z",
+      "source_ts": "2026-12-02T05:37:40.000Z",
+      "session": "closed",
+      "summary": "TSLA news (JournalArta): tsla stock rises 2.59% as SpaceX merger talks advance",
+      "payload": {
+        "headline": "tsla stock rises 2.59% as SpaceX merger talks advance",
+        "publisher": "JournalArta",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHhxUTZhaEllWEhUMVpzeFlCWE1rSTh4X3VBMEdNd2hhdHFIaEJrbkFEXzFPdVZnckVHem9zUHo4SVpxMjU2Y2ZRbzJzZnJTa3FSaHVxUXlETWlFQVJFUE9rVko4ODRhWXVDaXF4VGhmMmptOThheG43REhZUmxuOVJoTVZSRk5tODBienBXSHdIVlAzMHRhaVlmMkI?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T05:37:40.000Z",
+        "age_minutes": 17.6,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-9b669f3c153b",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T06:00:15.000Z",
+      "source_ts": "2026-12-02T05:52:00.000Z",
+      "session": "closed",
+      "summary": "TSLA news (Stocktwits): Cathie Wood\u2019s ARK Sells Tesla And Buys SpaceX \u2014 Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
+      "payload": {
+        "headline": "Cathie Wood\u2019s ARK Sells Tesla And Buys SpaceX \u2014 Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
+        "publisher": "Stocktwits",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUGEwZjFIRjZCOUczZ2lZekNCM0E0cUJVRzdlSDVGZ1NQekM2SWlyWmJ3LWVQZGFRQ19zMDZ1S1MtNmdQZFJHSVJsSjRmRWNBX2NJLUpQWnJmcC1HY1U5MlVEcnAyXzdySVIwN2ROaUJ4NmVFLURTUnpRZkRyd3NCVnZYc0dFMThld3VWOUhWQzVHT1hKUG5hc3ladlZpY1pIUzFRT3hRUnEwSEVYclhMSlVEREhNUWJFUmJYUEEwUV9pcVNGWUR5SUN2ZDJpS1ZvY01FYzhpMmpCSjQ?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T05:52:00.000Z",
+        "age_minutes": 8.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-88423e82b034",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-02T06:00:15.000Z",
+      "source_ts": "2026-12-02T05:41:02.000Z",
+      "session": "closed",
+      "summary": "AAPL news (JournalArta): Apple shares fall to $351.19 as the S&P 500 advances",
+      "payload": {
+        "headline": "Apple shares fall to $351.19 as the S&P 500 advances",
+        "publisher": "JournalArta",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUFlUzBtSVRrWTctWFRwbzVtZ0cyeHpFX0hLRWg2TXloU0JBM1pPYl8yUUo0S2dwc05xRGVZMk53QmFoZFVoMmRnYTA2ZEJTcm5UMGZYTFJ3NXZkQjh1cnFNZS1WRXRmRHVnOG55NVNqaTcwTVpQaWEzSmpkN3lxbXg1N3h1Uk1SRlRoVzZzczlGMG8?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-02T05:41:02.000Z",
+        "age_minutes": 19.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-78a75f1c04ac",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-02T06:15:15.000Z",
+      "source_ts": "2026-12-02T06:09:54.000Z",
+      "session": "closed",
+      "summary": "AMZN news (Seeking Alpha): Amazon's AI Spending May Slow, Then Grow Strongly Again (Rating Upgrade)",
+      "payload": {
+        "headline": "Amazon's AI Spending May Slow, Then Grow Strongly Again (Rating Upgrade)",
+        "publisher": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUEM4Slc5VDhveWNnVV8xOEJtQ0QxeUZjdkU3UUQ0TGpMSnRDZ3o4V3NQZTFMaVk1Q21rNnk5VngzeE1Qb3gxb2E1RmIyYXBVMFdlekxVQU1uMEVkVzJVMFNmcVhoSzRqUGRwT3E5NEpQbTltMkJEQ29zSzFEZzVNeTlNMDdfMTlxVzN0WmN1UnRiblN0ZHdtcEtkSHFrbHJTUWc?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-02T06:09:54.000Z",
+        "age_minutes": 5.4,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-161f541236ab",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T06:55:15.000Z",
+      "source_ts": "2026-12-02T06:48:11.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Forbes Middle East): Jensen Huang's Net Worth Rises $4B As Nvidia Stock Gains",
+      "payload": {
+        "headline": "Jensen Huang's Net Worth Rises $4B As Nvidia Stock Gains",
+        "publisher": "Forbes Middle East",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON3BLVlR0dzNhaDV5WlN4RnNfbDB4UkFFanpCaTBmb0l1ZUxJa2FkZzgwWjFpU1BMMXQ3X2hoUDVleThTTUNJa2dHZnpsRzd4MzhlS01EWks4b2RlN2tXQlZ4OHMtYUp5bThQSXNLdEtjbjl4b2JsdEg4eE9LZ3dnd2Z5dFVhekdTTDRsR2FiUWxMRGZ3MGJzbkxpZ1NJMmItTnBkLUZfQUlLTHN5TXI0Y3l6VFVDMlFUaWxRZlNFa3JCVmtDTVJuSGU5OUpGbndpbWs2MTczbklkeWhJ?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T06:48:11.000Z",
+        "age_minutes": 7.1,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-beb40c693bae",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T06:55:15.000Z",
+      "source_ts": "2026-12-02T06:47:02.000Z",
+      "session": "closed",
+      "summary": "TSLA news (The Motley Fool): Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+      "payload": {
+        "headline": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR0w1cHJEb2Y1eW9CVTRodkNnYVpMSGdsVUVZaC1NbVhyOEZKZWRqSXdaczBDcENsclh4QUsySE82V0FtRl9xMnBXbGw1ZnJEQWQxSGtZYzdXN2lsWVN5cjlWdHVSZXFFVWJuLTdGcUU1TXg5VmhLS3FSeEpBOFc2bFRLd3JYYTJvQUc2bFNCZEc1MktnMFpzZmcxbTZNY2Q1VlRPRUpwdWVUekk4SFV5X2lQaEVtMkhpQXJUelF0TkduTWZpeFFTQU8wbkdSUUpxRUJxS0FLdw?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T06:47:02.000Z",
+        "age_minutes": 8.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-f05dad7a2b61",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-02T07:20:15.000Z",
+      "source_ts": "2026-12-02T07:07:52.000Z",
+      "session": "closed",
+      "summary": "NVDA news (www.trendingtopics.eu): Cerebras Stock Jumps 17% After Nvidia Deal",
+      "payload": {
+        "headline": "Cerebras Stock Jumps 17% After Nvidia Deal",
+        "publisher": "www.trendingtopics.eu",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rWTRDNU94ZEFwemdUZFAyb250Q0EwbkRkd3UtZlZkZlZVQjNPRXlaXzBqUERlLTI1Vi1zU3I0dEJpUHd5cVpBOXVJblU5TkFSemlVQ1c0YTZDbkNxQXpHOEpZNVlsSldtZ3hONllyb09wbjNtdThF?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-02T07:07:52.000Z",
+        "age_minutes": 12.4,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-METAUSDT-0236b974b9c7",
+      "type": "news",
+      "symbol": "METAUSDT",
+      "received_at": "2026-12-02T07:25:15.000Z",
+      "source_ts": "2026-12-02T07:19:43.000Z",
+      "session": "closed",
+      "summary": "META news (GuruFocus): (META) Meta Builds IRL App for Discovering Local Events",
+      "payload": {
+        "headline": "(META) Meta Builds IRL App for Discovering Local Events",
+        "publisher": "GuruFocus",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONVVJUGZMM0xMaU1jU3lSUERFcDlOTHk5a21QWllZNjN2RlNxVExLZlJ4VUtCSzYwSF9HNFduZjdqeUpmZDB2UldzMHdPRTRHYmtlMjFjRVNuZ2xZMlBJY25QZWkxdEppcV9BRFo4SGE0aTFDb2hsYlpWc2ZkWkR3N0JkQ0g5NUJQeFRNT2N4czJBS0tJY19n?oc=5",
+        "feed": "google_news:METAUSDT",
+        "published_at": "2026-12-02T07:19:43.000Z",
+        "age_minutes": 5.5,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-TSLAUSDT-166446191d7e",
+      "type": "news",
+      "symbol": "TSLAUSDT",
+      "received_at": "2026-12-02T07:30:15.000Z",
+      "source_ts": "2026-12-02T07:22:35.000Z",
+      "session": "closed",
+      "summary": "TSLA news (Coinpedia): Tesla Stock Valuation: Is 194x Earnings Too High As Robotaxi Rivals Multiply?",
+      "payload": {
+        "headline": "Tesla Stock Valuation: Is 194x Earnings Too High As Robotaxi Rivals Multiply?",
+        "publisher": "Coinpedia",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnhtSHF3bDVLcXhCTFVobUl3MXFMbHdxWkllWlhQNEtKYjVkVGgzNHRjNzJuOEdYZnNEeC1OTm1zZkowQnBhVkNjanJxbWV5RHlpeHJvS255ZWd1S0taczhWRktmNTI4V0lIVzFRbEFnbGlZazNkRDN5dl9vdGIxYV84aVRzYjBoQmk5ajVzd0FrZ25jbDJOQjlDSzRMMDIwcTJrZF9xNFcyVU5YQUx0Q2NtMkRSZ9IBuwFBVV95cUxOVlBxbWkxa3poeFlsVmp3WWY4TlhsS0lKYnJSVGFCeEhkSmRVSkZIZ3N4REJXT3RqcXZiRkE1ZG5XZU11V1hXYy1LR2xqa19ua3BkNmQ1S3NtS2pGWWhVWUZqcGR1bTllSmtVai0tVmVXTWRHcU9qTDVBMnZmQnBvQmFKN3NZeS04TjdjaUF0YkhBWDNUbmNmRFkxMnFKR3kyWmpmM0VwSldCMkx5NnpNdDBKLTFVS045RG5n?oc=5",
+        "feed": "google_news:TSLAUSDT",
+        "published_at": "2026-12-02T07:22:35.000Z",
+        "age_minutes": 7.7,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-METAUSDT-a0d7438e2f8a",
+      "type": "news",
+      "symbol": "METAUSDT",
+      "received_at": "2026-12-02T07:30:15.000Z",
+      "source_ts": "2026-12-02T07:09:30.000Z",
+      "session": "closed",
+      "summary": "META news (ad-hoc-news.de): Meta Platforms stock slips to EUR 590.70, down 1.34%",
+      "payload": {
+        "headline": "Meta Platforms stock slips to EUR 590.70, down 1.34%",
+        "publisher": "ad-hoc-news.de",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2Z0Mm5SVm9NQXAxcHp4WWlaa2ozQzczVy1WWTJ4b01vMVRtclR5V0ZjQlFlZzlId2hwOEg5eHgwdUw2Ty0wRGhCMDB0YS1mY2N3V1g5LXMwRDF6Z0wzLXpBNm5Ua0lpYi1tQjBsaEV2ZHlCZTlTTFVtYjgxRk5oUnljQzdxV1pUdUlZeDlfSTBBOXlMYTdldE1FbDloRlFnQUE2YWpLNG5XNjZJ?oc=5",
+        "feed": "google_news:METAUSDT",
+        "published_at": "2026-12-02T07:09:30.000Z",
+        "age_minutes": 20.8,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    }
+  ]
 }
