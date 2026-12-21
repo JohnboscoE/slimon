@@ -19,10 +19,10 @@
     "cooldown_until": "2026-12-12T04:25:15.000Z"
   },
   "llm_budget": {
-    "day": "2026-12-20",
-    "calls": 0,
+    "day": "2026-12-21",
+    "calls": 5,
     "cost_usd": 0.0,
-    "calls_closed": 8
+    "calls_closed": 0
   },
   "positions_last_tick": {},
   "recent_closed": [
@@ -63,39 +63,39 @@
       "detected_at": "2026-12-20T12:00:15.000Z"
     }
   ],
-  "last_session": "closed",
+  "last_session": "pre",
   "position_reviews": {},
   "event_last": {
-    "volume_spike|METAUSDT": "2026-12-21T05:00:15.000Z",
-    "range_expansion|AMZNUSDT": "2026-12-21T02:05:15.000Z",
-    "volume_spike|AMZNUSDT": "2026-12-21T05:00:15.000Z",
-    "volume_spike|GOOGLUSDT": "2026-12-21T04:35:15.000Z",
+    "volume_spike|METAUSDT": "2026-12-21T10:15:15.000Z",
+    "range_expansion|AMZNUSDT": "2026-12-21T08:30:15.000Z",
+    "volume_spike|AMZNUSDT": "2026-12-21T08:30:15.000Z",
+    "volume_spike|GOOGLUSDT": "2026-12-21T07:45:15.000Z",
     "us_regular_open|None": "2026-12-18T14:30:15.000Z",
-    "price_move|MSTRUSDT": "2026-12-21T02:05:15.000Z",
+    "price_move|MSTRUSDT": "2026-12-21T08:25:15.000Z",
     "price_move|CRCLUSDT": "2026-12-21T01:05:15.000Z",
     "us_regular_close|None": "2026-12-18T21:00:15.000Z",
-    "volume_spike|SP500USDT": "2026-12-21T04:45:15.000Z",
-    "volume_spike|MSTRUSDT": "2026-12-21T04:15:15.000Z",
-    "volume_spike|HOODUSDT": "2026-12-21T05:00:15.000Z",
-    "volume_spike|COINUSDT": "2026-12-21T05:00:15.000Z",
+    "volume_spike|SP500USDT": "2026-12-21T10:05:15.000Z",
+    "volume_spike|MSTRUSDT": "2026-12-21T10:15:15.000Z",
+    "volume_spike|HOODUSDT": "2026-12-21T09:00:15.000Z",
+    "volume_spike|COINUSDT": "2026-12-21T08:25:15.000Z",
     "price_move|HOODUSDT": "2026-12-18T16:50:15.000Z",
     "range_expansion|HOODUSDT": "2026-12-21T01:05:15.000Z",
     "range_expansion|GOOGLUSDT": "2026-12-21T02:05:15.000Z",
     "range_expansion|SP500USDT": "2026-12-21T05:00:15.000Z",
     "volume_spike|TSLAUSDT": "2026-12-21T04:15:15.000Z",
     "range_expansion|AAPLUSDT": "2026-12-21T01:05:15.000Z",
-    "volume_spike|AAPLUSDT": "2026-12-21T05:00:15.000Z",
+    "volume_spike|AAPLUSDT": "2026-12-21T06:45:15.000Z",
     "price_move|GOOGLUSDT": "2026-12-21T02:10:15.000Z",
-    "volume_spike|CRCLUSDT": "2026-12-21T04:15:15.000Z",
-    "range_expansion|NDX100USDT": "2026-12-21T00:05:15.000Z",
-    "volume_spike|NDX100USDT": "2026-12-21T04:25:15.000Z",
-    "volume_spike|NVDAUSDT": "2026-12-21T04:40:15.000Z",
+    "volume_spike|CRCLUSDT": "2026-12-21T10:20:15.000Z",
+    "range_expansion|NDX100USDT": "2026-12-21T07:05:15.000Z",
+    "volume_spike|NDX100USDT": "2026-12-21T10:15:15.000Z",
+    "volume_spike|NVDAUSDT": "2026-12-21T06:35:15.000Z",
     "range_expansion|METAUSDT": "2026-12-21T02:05:15.000Z",
     "range_expansion|TSLAUSDT": "2026-12-21T02:05:15.000Z",
     "price_move|COINUSDT": "2026-12-21T01:05:15.000Z",
     "range_expansion|NVDAUSDT": "2026-12-21T01:05:15.000Z",
     "range_expansion|COINUSDT": "2026-12-21T01:05:15.000Z",
-    "range_expansion|CRCLUSDT": "2026-12-21T01:05:15.000Z",
+    "range_expansion|CRCLUSDT": "2026-12-21T06:35:15.000Z",
     "price_move|METAUSDT": "2026-12-17T15:40:15.000Z",
     "range_expansion|MSTRUSDT": "2026-12-21T01:05:15.000Z",
     "price_move|TSLAUSDT": "2026-12-18T21:00:15.000Z",
@@ -115,7 +115,7 @@
   },
   "recent_decisions": [
     {
-      "tick_id": "20261220T003015",
+      "tick_id": "20261221T093515",
       "action": "NO_TRADE",
       "instrument": ":none:",
       "confidence": 0.95,
@@ -124,7 +124,7 @@
       "execution_status": null
     },
     {
-      "tick_id": "20261220T003515",
+      "tick_id": "20261221T095515",
       "action": "NO_TRADE",
       "instrument": ":none:",
       "confidence": 0.95,
@@ -133,7 +133,7 @@
       "execution_status": null
     },
     {
-      "tick_id": "20261220T004515",
+      "tick_id": "20261221T100515",
       "action": "NO_TRADE",
       "instrument": ":none:",
       "confidence": 0.95,
@@ -142,7 +142,7 @@
       "execution_status": null
     },
     {
-      "tick_id": "20261220T005515",
+      "tick_id": "20261221T101515",
       "action": "NO_TRADE",
       "instrument": ":none:",
       "confidence": 0.95,
@@ -151,61 +151,10 @@
       "execution_status": null
     }
   ],
-  "last_log_commit_at": "2026-12-21T04:40:18.383Z",
+  "last_log_commit_at": "2026-12-21T09:55:23.535Z",
   "closes_sent": {},
   "macro_fired": [],
   "news_seen": [
-    "9928a28a9635",
-    "2add30c8cf91",
-    "e2aec5fdb952",
-    "d3ab552c1006",
-    "581755cffa44",
-    "e0a9d9c86e48",
-    "c91557ecff19",
-    "22028c693966",
-    "f7d9103254e6",
-    "7cb8d519f2c6",
-    "6b2c068e3cf5",
-    "6162160a3c83",
-    "cebbe9929a9e",
-    "48eab1b10394",
-    "f2e16bec2271",
-    "a92ab7041e27",
-    "cc556095aa91",
-    "e7e57677669b",
-    "8672ce899bea",
-    "a479b28674cb",
-    "2d191efac5d6",
-    "ccee20144131",
-    "d83720e97e36",
-    "f680da5b0514",
-    "0eab816cd628",
-    "3055b0b6534d",
-    "d9b62782d9c6",
-    "17db352d6965",
-    "b3a84acececd",
-    "854e10f2b3ea",
-    "d52dd98025b7",
-    "7b24935de897",
-    "c5fff1232dd4",
-    "598fc876dedb",
-    "8051a7bb07a8",
-    "45875fc8a49a",
-    "163d844469d3",
-    "012cd46c523f",
-    "cf3ecb9aa9fc",
-    "a1a7c0a3847c",
-    "bd104fb4f4bf",
-    "6c6cc8fe9166",
-    "b172c8d15c2b",
-    "1ff1c0ca9083",
-    "5c079f781f64",
-    "3a004af86964",
-    "7d8a526546f8",
-    "9d2a8e6d92e3",
-    "57b2e985a5ba",
-    "9b4b64cdc624",
-    "8ab558fbe793",
     "e6cc9952a811",
     "fa6fc781099d",
     "40813991f8d7",
@@ -954,1227 +903,62 @@
     "89301f22db81",
     "25a3888519e3",
     "843c3cdf84f6",
-    "282712034083"
+    "282712034083",
+    "a1fda78f8894",
+    "017f844ae868",
+    "80ea363eff26",
+    "c5b05aff6b58",
+    "fdd8a2d9a5d5",
+    "496115a9f3e4",
+    "da3c071c0348",
+    "7a817677da21",
+    "2902ad2f4d89",
+    "f3bdeed63917",
+    "b80e10bfe1e1",
+    "f47b4a173bf0",
+    "8dd7053db612",
+    "52887aa1df1f",
+    "fd5cb7ad6334",
+    "7e3f5b3284c2",
+    "9b26e33e01f2",
+    "5d4ce690b874",
+    "524aa3ea15bd",
+    "89f2b0cf875b",
+    "1f752e6f2f9f",
+    "876b76f0dae4",
+    "4bcdd0943a98",
+    "f072caf734d1",
+    "76124b25b68e",
+    "195192152098",
+    "50d21f1975a7",
+    "99f8919d05f9",
+    "540fdb28596b",
+    "f66e8a4ab965",
+    "89f95e1f787d",
+    "86fd59c9d030",
+    "1ed5aa5aa356",
+    "33adb7e8ed75",
+    "82569e1849d4",
+    "85aa38180bd1",
+    "8b1f7f8263a8",
+    "a07a9595efb5",
+    "47e78cf8a16a",
+    "8cd79b2d8c6c",
+    "37ba915959fa",
+    "a23934e67b49",
+    "8a3c750d5bd5",
+    "7a22a841ab70",
+    "5e14ba41e25c",
+    "f04df1731621",
+    "11781b4e3b35",
+    "cbd2e26c3c72",
+    "17b4a3506cad",
+    "9d99b03f6527",
+    "0093551e92cb"
   ],
   "news_wakes": [
-    "2026-12-21T04:55:15.000121+00:00",
-    "2026-12-21T05:10:15.000128+00:00"
+    "2026-12-21T09:35:15.000147+00:00",
+    "2026-12-21T09:55:15.000178+00:00"
   ],
-  "news_pending": [
-    {
-      "id": "evt-news-NVDAUSDT-eb55e0c3889d",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T19:30:15.000Z",
-      "source_ts": "2026-12-20T19:07:18.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Crypto Briefing): Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows",
-      "payload": {
-        "headline": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows",
-        "publisher": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSjA0dXNFVkI4MWI1bjQ1YTZ4R2NiMWxYdm5aY2RDeGlkeVFaWVFyNnh4VXlIZkNuMUFqU21JYzh4MmM4T0ZYYU1odHdCdWdVaWFmTXpMZ2lpR0U3amJJa2J5RXVYV0pidWJSQ2dXNTlkMDN4WFV2YmxR?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T19:07:18.000Z",
-        "age_minutes": 23.0,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-c359ea313b73",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-20T19:55:15.000Z",
-      "source_ts": "2026-12-20T19:47:29.000Z",
-      "session": "closed",
-      "summary": "TSLA news (TechnoSports Media Group): SpaceX, Tesla End Merger Talks Over Valuation",
-      "payload": {
-        "headline": "SpaceX, Tesla End Merger Talks Over Valuation",
-        "publisher": "TechnoSports Media Group",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NRTJ5MFFlRTRZa3p0MktFQ2ppTnVqUC1GU1FORjczTW1tblpZb2dfV3ZFSVZqc2NtVk9BZ1R0eGJUX0N5dmtCQ2VIUXFKOVVDSFhwR2FtS3JQTnRjeVlsa2w2UHBJNzZyX1U0?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-20T19:47:29.000Z",
-        "age_minutes": 7.8,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-c1b180c5665a",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T20:00:15.000Z",
-      "source_ts": "2026-12-20T19:55:50.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Coinpaper): AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market",
-      "payload": {
-        "headline": "AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market",
-        "publisher": "Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTJVWHNlcnAxV0dhNWRqbFRZOEpaSGF4OFNzSEg3TjVjR2JyTzdVdnZGbkdFYjBNdGlkaHFJQkVuUllydFBxRldGcVQyb1Y1bFRGU0NoNzAyRkN1U21ITk5OaVRINXcyYm9UUmFiUzNBQ3FMeEJaSVBwV0JvVEJwQVg1RGJQcHh2YnE5ZTdTNV85RDBEMTB1Vm41OWhqa2s5M2FTNXdOdmtiM2swdURLcA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T19:55:50.000Z",
-        "age_minutes": 4.4,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-METAUSDT-88bc9f8a6707",
-      "type": "news",
-      "symbol": "METAUSDT",
-      "received_at": "2026-12-20T20:10:15.000Z",
-      "source_ts": "2026-12-20T20:06:36.000Z",
-      "session": "closed",
-      "summary": "META news (Pluang): An analyst ranks Nvidia, Alphabet, Meta and Ama...",
-      "payload": {
-        "headline": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
-        "publisher": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IbDhsSzlMU3RjdldhWXdocTVvSzJ5aTlqSmMxdkhqRjZ6a0MtdnNadHhnbjlkTXBwbHZDN01UX0oxWGFDVVZtS2NOb3UtSHBnSExabWQ4TlNtc3pKU05QZUxhVTNKRmJXd0dmcy1GN2FUVUQ5MndhcHFDd1E?oc=5",
-        "feed": "google_news:METAUSDT",
-        "published_at": "2026-12-20T20:06:36.000Z",
-        "age_minutes": 3.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-21c387b75532",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T20:10:15.000Z",
-      "source_ts": "2026-12-20T20:06:12.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Investing.com): US Senate passes export-control legislation amid Nvidia concerns By Reuters",
-      "payload": {
-        "headline": "US Senate passes export-control legislation amid Nvidia concerns By Reuters",
-        "publisher": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3FjdUZvY1lud0JBTWdNUS1KWWxZdjBlS29VMUFldmZMX2Zwem5Gb2VPSVVJQkdMOUppNG1TOU1nZmJma0lNbUNVdVduSnNCdS10THdFWWlZb3lSUWpOTXMzcHA4bnFvbV9DdWNlTEVTYUF1RWhhRGU3emFHQ0hWQVFFa1lRN1ROaDVCbGpQSEJ1Z0R1a3Y0NUVCYWQxUEZLbzN6ZnRST05UNDBjdUY2cUxlN0E5NzlPQmV5ZA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T20:06:12.000Z",
-        "age_minutes": 4.1,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-GOOGLUSDT-dc4eaee5eb2e",
-      "type": "news",
-      "symbol": "GOOGLUSDT",
-      "received_at": "2026-12-20T20:50:15.000Z",
-      "source_ts": "2026-12-20T20:46:27.000Z",
-      "session": "closed",
-      "summary": "GOOGL news (FXLeaders): Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
-      "payload": {
-        "headline": "Anthropic ANT Surges Ahead of Nasdaq-100 Debut as Amazon and Google Stakes Soar",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2JzTGlkOEMzbDd0bEtQWnRiU3l4OWtYMnlnNmxRNkV5T0lKMmJFQU8yMGsyWEx6WTNKdmlHZVhNcG55VVFPMktvaHQ1cndIUnBuei1hZl9jZEc4SEZzOHZRR2pKTnM1VHFoRWpIbDY2NTZ2VXI0Um1GbU9hOHhtRUs5ODV1dzNnWFNTRTlGcnJWZUtqaEZ6VDNDcnFMbTRhd3hvMDhBcGZVWVE2c25EQ2hJMFFDUFZlY2JmbEh6cw?oc=5",
-        "feed": "google_news:GOOGLUSDT",
-        "published_at": "2026-12-20T20:46:27.000Z",
-        "age_minutes": 3.8,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-AAPLUSDT-06154b253c83",
-      "type": "news",
-      "symbol": "AAPLUSDT",
-      "received_at": "2026-12-20T21:25:15.000Z",
-      "source_ts": "2026-12-20T21:19:00.000Z",
-      "session": "closed",
-      "summary": "AAPL news (www.foreignpolicyjournal.com): Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group",
-      "payload": {
-        "headline": "Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group",
-        "publisher": "www.foreignpolicyjournal.com",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRHg1OVhkRjBNdE1vR2tsVEhQMFBmYzVoWVFJTXRjWExaZjFqWDF5RkxCa01lWUNwTkhfOXBjN2hBZ3VqaDdvOEZkaklDNFRwbzdULVhqSFltQnBwaG1zWjNTT0UzSU1NcjRKWWRnOHlyVk9hMnRsYVNEcTZwbVkyMm84eHBjUXFZcXJzOUVCYXQ2cW9HVHBJYnpWQm9QYjVrVmlnaGt1cU9RZFozM2MzNkJ0SS1yTUkwRExIWmpzWEtQWXl0Y01wOVEycERBN01yaE1rMV9oQTRYMlAxWFlpaVN0TE5fOGRBc1k3Vk9naklhelZVVzh0X3FR?oc=5",
-        "feed": "google_news:AAPLUSDT",
-        "published_at": "2026-12-20T21:19:00.000Z",
-        "age_minutes": 6.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-3df918ed6ea0",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T21:25:15.000Z",
-      "source_ts": "2026-12-20T21:07:03.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Yahoo Finance): Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-      "payload": {
-        "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T21:07:03.000Z",
-        "age_minutes": 18.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AMZNUSDT-9a8ba63ab20b",
-      "type": "news",
-      "symbol": "AMZNUSDT",
-      "received_at": "2026-12-20T21:25:15.000Z",
-      "source_ts": "2026-12-20T21:01:59.000Z",
-      "session": "closed",
-      "summary": "AMZN news (AD HOC NEWS): Amazon's Drone Pact, Cloud Expansion and a Raised Target Give the Stock a Lift",
-      "payload": {
-        "headline": "Amazon's Drone Pact, Cloud Expansion and a Raised Target Give the Stock a Lift",
-        "publisher": "AD HOC NEWS",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWjJRa3ZYb2poalNiQU5fUnJ1cTBkczZ4d1NVTW8tZHlJejhXb290WTc5TDQ0aU13S25oTm43YVVZMU1MVTNkT24xWUNCemxkemZ5X25MSUhHYVBOcEZjOUcybEhuWjE2MHl3ZEU5VDJpRVVrV3U5SWFQT3RmeURTLV9aNWcyRHRQNDlUdEZmMHUxNklDbDZUX2ljN0pHdmxXd3hsT2lxSndHT3ZBZzBoMzNUTjdSWkhtQVJNczRfbDVSUHlKamw0UUhwWGprLWM5MXpPQVpkTEpRU3dJVVdyakVYYw?oc=5",
-        "feed": "google_news:AMZNUSDT",
-        "published_at": "2026-12-20T21:01:59.000Z",
-        "age_minutes": 23.3,
-        "held_position": false,
-        "market_confirmation": [
-          "AMZNUSDT 5m volume 6.7x median"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-96a4a6215fab",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-20T21:30:15.000Z",
-      "source_ts": "2026-12-20T21:20:05.000Z",
-      "session": "closed",
-      "summary": "TSLA news (Benzinga): Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-      "payload": {
-        "headline": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzFiYktqVDh4RkxNNDRNSUdNR2I0X21uYWFFTmJYSFRsRUJXZ0gtNGhXWTkyOHBzYzBSWlRhWkFTR1lZbHFlcC0xeldoMGtnMmtLWnBrSU0yUWNsTDZfaG5TdjlYeVZnNGR3YWNhVXBhUElEcWZfYW56bXF3V0ZjWGoyMEVZQXNQVDJnR3RlU29fd2dGOFhCcVJnYzFKb2ZoTDZHejFxeFRsa2t1V3lTVjFISExXMEl4OTY1bnBBV2xVcHJ6TXZuRmdjZ3c1bDEzaHBvWi13?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-20T21:20:05.000Z",
-        "age_minutes": 10.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-GOOGLUSDT-36dc368274f0",
-      "type": "news",
-      "symbol": "GOOGLUSDT",
-      "received_at": "2026-12-20T21:50:15.000Z",
-      "source_ts": "2026-12-20T21:47:08.000Z",
-      "session": "closed",
-      "summary": "GOOGL news (FXLeaders): Anthropic ANT Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-      "payload": {
-        "headline": "Anthropic ANT Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXEwZmJtRXhqVU9HSGRCT3pBamhxUUpfTzZOTUdHbExPUmVkS2FOX1JSNlllZ0ZhbTA5QjZUV3VzbUlMSGhDRmZUWE93SjlEOFBVMjZWaVNma3Q5a1NGTlRZejRRTWduNmlfQWhMdVRsWGtaZldiSHlVc1hoanR4enFHa1BibE1DSXQ5WVQya2xqRWctVXhSQWc0OVotQmNDbXNobHladlFVb3NVSHoyTTE3eTFnc0hi?oc=5",
-        "feed": "google_news:GOOGLUSDT",
-        "published_at": "2026-12-20T21:47:08.000Z",
-        "age_minutes": 3.1,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-METAUSDT-d93857190b10",
-      "type": "news",
-      "symbol": "METAUSDT",
-      "received_at": "2026-12-20T21:55:15.000Z",
-      "source_ts": "2026-12-20T21:51:28.000Z",
-      "session": "closed",
-      "summary": "META news (Coinpaper): AppLovin's $1.5 Billion Criteo Deal: Can It Challenge Google and Meta?",
-      "payload": {
-        "headline": "AppLovin's $1.5 Billion Criteo Deal: Can It Challenge Google and Meta?",
-        "publisher": "Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUFZa0NkWFQtQ2xybmtUanhaSmVkSnE0R1YxeHc0dGlaR3VGMVpGYkxSYzd6NWZRaHlkNjNkQ0h5ZHk3MWpaNUNTeXJvSHIxeVd2aFRNM1Fub29ndzBsQlo3NG1JNFRoejNBcndBNl81TVNGemhRZ3hsZkhrMnJMSjRmRkhmdU1pMWhBd0RZLV80VGl0YVNiZFl0MS0?oc=5",
-        "feed": "google_news:METAUSDT",
-        "published_at": "2026-12-20T21:51:28.000Z",
-        "age_minutes": 3.8,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-8d7abea20834",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T21:55:15.000Z",
-      "source_ts": "2026-12-20T21:50:05.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Benzinga): Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet",
-      "payload": {
-        "headline": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2tlUkYwdU11d2dNNUxJM2lGc09wSnBxSlJEaTI0MF9meG45Q1lqNjRFWWdXdGRlNTZ4aXZFcmJJeHBvWmxqcENhZEVscVBjaGJuNjk5RGhpX2hMSzdlaGhhbG5WckVXYUR6MTQxdkFqc3hUei12SlFZLUhlbFBpaUFlUzV2Z0t0cmpQdWZtaGhtdWhMcGV4OFpDOUVKTEFOWTQwSHVyOGJUTjNvRWtIRjFYeTZQSVJ6alljMUdRQmNxZHZNSWV1c3FfNlh3dXJvQVhKcHhn?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T21:50:05.000Z",
-        "age_minutes": 5.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-c1d08262c429",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T22:10:15.000Z",
-      "source_ts": "2026-12-20T22:05:01.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Seeking Alpha): SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
-      "payload": {
-        "headline": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
-        "publisher": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjU1SUtZVVdfQjNuWVljeGpPbWdQazV0TWZwa2tmZGYwOXRDU2VXU3hKZXFLczRlbjBYOG9XNmk0TzNCRHNXSEJxalpGaUxwRGlOQ2I0LVJ5WVNTQ2R5NFJRTHJRaGh5dlRvN3d4aGN5bGNBYnVkdWc5c0luamV0WHFkN3BBZHMyNGQ0N1FhMnpiOGRMUTdESXNmRDhpcHFUWDVCdHpkNFhUZFpzc1E?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T22:05:01.000Z",
-        "age_minutes": 5.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-AAPLUSDT-531427d946a5",
-      "type": "news",
-      "symbol": "AAPLUSDT",
-      "received_at": "2026-12-20T22:30:15.000Z",
-      "source_ts": "2026-12-20T22:09:30.000Z",
-      "session": "closed",
-      "summary": "AAPL news (Simply Wall St): How US Made 5G Memory Will Impact Apple (AAPL) Stock",
-      "payload": {
-        "headline": "How US Made 5G Memory Will Impact Apple (AAPL) Stock",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekVYb0hPSW1XMHpxZENtNlFFZEVkMXZ2X3hkT3V4TUFmSEpVUjVlWDVfd0FSbzFmamZ0c1ltLWtpWkdxZFNNN016VFhLR2FUemgxTTFLaTVxR2NPNHpOSjh6VTk2Tzd5dWpucEdDYkVvSXF6N2lxeTlSUG9VaFdJOHZZQXFvU1JTN0hpQVFMR1JqUmxGdTBwN3pnbVpSMWZXQ18tWnI1bk9DQ0ZjbnNF0gG0AUFVX3lxTE9lekFrcEVIOFBIYTZSelhEaXh6WlV4Z2s0d0RzSW1WWG00U1AyVXJLMURCTmctc0tVQVN3VUJtNFd4OFFXVnllbVJqNXkxXzhjSm5XMUtZdGRfU0JORFozenh5Q25SQUJWNUVGUEZWZlRxdjFQd25SVTBfZldXd1dsZEoxNVpET0l2aGVzYXRrWGVfZ09VY3VYYkV2YXotWTNMbWNvQkRXSE5LcDRTUWYyM0ZIMg?oc=5",
-        "feed": "google_news:AAPLUSDT",
-        "published_at": "2026-12-20T22:09:30.000Z",
-        "age_minutes": 20.8,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AMZNUSDT-0a3d67df2c70",
-      "type": "news",
-      "symbol": "AMZNUSDT",
-      "received_at": "2026-12-20T22:40:15.000Z",
-      "source_ts": "2026-12-20T22:35:54.000Z",
-      "session": "closed",
-      "summary": "AMZN news (Coinpaper): Amazon Plans 20,000 AI Glasses for Drivers as Wearable AI Gains Momentum",
-      "payload": {
-        "headline": "Amazon Plans 20,000 AI Glasses for Drivers as Wearable AI Gains Momentum",
-        "publisher": "Coinpaper",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFlrMjBkTHdXNWdVbnJPdUo3Tl9PVERjUElWTklzdkhaYXR6RXlhaW42aGFlV19HRE9lS0dTU3ZkcFlCOEtCbWN0bUpZa1UxbmFCc3I2eFJxRXRBVi1FbEJ5MjlPMXg3cjdVa0tJY2ptU3FHWlRGdGNVdEtDWHoyQ28yQ0xrdjVCaktqSUFBVVBoRGptY0dVN3NHc21XVW45a2c?oc=5",
-        "feed": "google_news:AMZNUSDT",
-        "published_at": "2026-12-20T22:35:54.000Z",
-        "age_minutes": 4.4,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-23665c2d95be",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-20T23:10:15.000Z",
-      "source_ts": "2026-12-20T23:05:08.000Z",
-      "session": "closed",
-      "summary": "TSLA news (TIKR.com): Musk: \u201cTesla Self-Driving Is Incredible.\u201d Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
-      "payload": {
-        "headline": "Musk: \u201cTesla Self-Driving Is Incredible.\u201d Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
-        "publisher": "TIKR.com",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRE5Ud0ctWlZfNXozc2hFbGpVT0xsVlFuS0dVcEdtYjRpclJTZTJ4bjhfZG9SYjkzZVhBWnhwSld1YTczdUd0TVZSQjdiSkxVZFhNR0ZzSTdobGFzazJEYnlaVUI1cnBGVFdSS2VZS2hxandHM2s4akVfQmJTQmtyOVZ3Nlo5d2htemFKXy1vc1VvR0dhWnJFck13WVpFTWZ1SlQyamlJVVo0SDlqQVljYjJ2bXlod1NwWTkybGxLamNIV0ItdGNEQmRZVm90WnlQWlNwRHFac3BJVWhCYkEwZ1hBU2NCTENBQXJjUHdEV29wTFBlNk50YQ?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-20T23:05:08.000Z",
-        "age_minutes": 5.1,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-fddff927fabb",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T23:50:15.000Z",
-      "source_ts": "2026-12-20T23:44:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (cwibc.co.id): Nvidia Shifts AI Chip Strategy as US Senate Tightens Export Controls",
-      "payload": {
-        "headline": "Nvidia Shifts AI Chip Strategy as US Senate Tightens Export Controls",
-        "publisher": "cwibc.co.id",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SdTQ1ZVBZZVc0c1RrWnBqY3BPWUdfNlQ4Y09kR0trX0puSUtNWHJxdWNqSEg0ODRCdnJSWGRsUkdDTmF4MDlkenhVMEdWa0NqeWhXUGlocjNYQjN4V2l6aHFYcw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T23:44:00.000Z",
-        "age_minutes": 6.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-874779ad8ef5",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-20T23:55:15.000Z",
-      "source_ts": "2026-12-20T23:51:50.000Z",
-      "session": "closed",
-      "summary": "NVDA news (FXLeaders): Nvidia, AMD and TSMC Face New China Export Risks as US Senate Advances Chip Controls",
-      "payload": {
-        "headline": "Nvidia, AMD and TSMC Face New China Export Risks as US Senate Advances Chip Controls",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2ZVZG5JU3NXazVNY1NVZFd6UlBWSm1Jdjdmamo0SkM4WW05TG9Bajc1QVpJNC15NVRhdHJsX182WFJzRDZSYkJDU1UtaURVcVZfQWVWS1NiY05fZE45QXVSM2NMRXdtemtNYnEwQkNkTkJ0NEFvMFAxMTNwSTMxNFRkV05pVlNMU1RLT2N4eXNrN2ViTHZLVmRnVmFkMlFZX1B5UkdJdzVad3ljLTJrWTRhT0J1cGRkQ2JybWoyZFFxZFJO?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-20T23:51:50.000Z",
-        "age_minutes": 3.4,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AMZNUSDT-fc061fc6aa28",
-      "type": "news",
-      "symbol": "AMZNUSDT",
-      "received_at": "2026-12-21T00:15:15.000Z",
-      "source_ts": "2026-12-21T00:11:32.000Z",
-      "session": "closed",
-      "summary": "AMZN news (FXLeaders): Anthropic ANT Stock Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-      "payload": {
-        "headline": "Anthropic ANT Stock Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaTk1YmNQNFFhTUVxczZmUERIb2JQcXU1d1NjRFB5V1pTWnlWNDc3eFRKa0FsdUg4eGFpbmZXb2xaRDNKR0RjYjY2RTItUEd5Rm9Bdk9hZ1huNGQ3ODFEQU1CWFBFWlpwZFhBTjQzOUFwS3BGU09QTEZudzdOR3VoXzl3VVFvb09PY0IxV3Ewd20wSEs3WXd1MXBsbmNKcFVGdmVsel9ZclM1cGRDdlVCYmI5ajJGMlI3NnUtdUpfdW8?oc=5",
-        "feed": "google_news:AMZNUSDT",
-        "published_at": "2026-12-21T00:11:32.000Z",
-        "age_minutes": 3.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-GOOGLUSDT-1c2a0dd8be71",
-      "type": "news",
-      "symbol": "GOOGLUSDT",
-      "received_at": "2026-12-21T00:20:15.000Z",
-      "source_ts": "2026-12-21T00:12:00.000Z",
-      "session": "closed",
-      "summary": "GOOGL news (GlobeNewswire): ROSEN, A LEADING NATIONAL FIRM, Encourages Alphabet Inc.",
-      "payload": {
-        "headline": "ROSEN, A LEADING NATIONAL FIRM, Encourages Alphabet Inc.",
-        "publisher": "GlobeNewswire",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSVB5RmZ6U2p2NDc5M1dqWlUzcV9GX3hfaGltYnRVT3VpSVZfMHZGS19yQjFUQUFXZk5YZm9wd0dfTWdWUk9nMmRERGZucXRUYXI4MUZBOElNbTV0bHFEWWNDd0kwa3FFbGhFSnBWbk9Wa3FkRTZ4Y2l4ZGFwaFgzMG14S3dFNlo2ek5ROWhTelN1UWNoRkY0d3VkT0Nwa0lUQmRKVG90cGRmd3ZiTE50QXI2T21XcFFRdDNyRkhheVJ5cm85bkwwMjlNRzNVRmNSaWxMMXg0ZEpHaTJ1Ql9CVEMwYXZnaFZhcVFuMlp0dzFmaVJzQXAwLTFfZFh5TEphM2VpcGM3UTFCb1BzMG9UQjRwVVlyQTlOd0xENE1qTTBBWlNXbFlMQ3R5RmpJdw?oc=5",
-        "feed": "google_news:GOOGLUSDT",
-        "published_at": "2026-12-21T00:12:00.000Z",
-        "age_minutes": 8.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-527ed7404cbe",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T00:50:15.000Z",
-      "source_ts": "2026-12-21T00:45:23.000Z",
-      "session": "closed",
-      "summary": "NVDA news (marketscreener.com): Shares rise in Asia, inflation and Nvidia remain a risk",
-      "payload": {
-        "headline": "Shares rise in Asia, inflation and Nvidia remain a risk",
-        "publisher": "marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORV95UkVSelIxSWJLeVJ2bldKN0J6RDVXclVyWHJaY29SUFlteVRySTV4bWpLMXVLaTJwWW9iVXZXWTRqdG5qYlFHMzA2LU5yRG5PVVdkZVJldjc1X1ZCZ2FrRDlBYTJ3S09WNGF0ekhQZFlkYmNoeXZ5THlOVDNRX0NMVS1DUEVyRGlfVHd5eTk5RDRGdmFXNWlnX0lTb0tOYU53QUl3emREUDQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T00:45:23.000Z",
-        "age_minutes": 4.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-a88fba541b20",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T00:55:15.000Z",
-      "source_ts": "2026-12-21T00:49:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (The Motley Fool): Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-      "payload": {
-        "headline": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-        "publisher": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY09nT2JwU3B5QU1iU0FyOVlJdExzUkNMM1hUZ09ibnNsZGtNbkpDbnFodTRZaVNWWXQ3VjUtSkFHNnVBZUpObE9EMmtnYkFpLWZwbl82LS0tYm1ZTlcxWHJ3N2pOQkRRcmlXeXBBZUhkM0RIMVJXSWVfWERyMW9fZFR3NVJDeXZTS2xaTnotZWFrQVhaUG5pcjk3NmNSMFR2WF9hVnpsdGhBeWZuOWhaOFVtYVZXOVFsMWdfaFVreGZYUQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T00:49:00.000Z",
-        "age_minutes": 6.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-f634d95c4992",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T01:00:15.000Z",
-      "source_ts": "2026-12-21T00:56:02.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Global Banking & Finance Review): Asian Stocks Rise as Inflation and Nvidia Risks Persist in Focus",
-      "payload": {
-        "headline": "Asian Stocks Rise as Inflation and Nvidia Risks Persist in Focus",
-        "publisher": "Global Banking & Finance Review",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdU91R2Rnck5IRWp3UjdOdDQ3Umk0X05ZZElTblNscHo2SXpCaDZYMkI5WWIxRTZXODJoVzRlelNpR2pMc09Dd1ZQR2VQNjJGSGpWdG53ZTZTNllvM3RSVjR4WWlLcUpKMGRpcmNaWU93aEp2SlFtTzdZUHJhYnVWZGxQQ1hmclpCX1JKc1pfOA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T00:56:02.000Z",
-        "age_minutes": 4.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-a3333ad6e98c",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-21T01:00:15.000Z",
-      "source_ts": "2026-12-21T00:52:00.000Z",
-      "session": "closed",
-      "summary": "TSLA news (The Motley Fool): Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
-      "payload": {
-        "headline": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
-        "publisher": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjZwUGVNOHZLaXc2MjVhd1E5dXN6VTduVGRLTGVmUV82TjE2UDJFUnJ3YzFuVkN1a2RwMHBGVy1lRi1Vb1I3YVJRQkF3WmJIYWVDeC00N1UyOWc2c3VxendEZkxJUmNTWmJmX3YxYllCMkh0RFpMVTNtY3lwd0pxdGo1ZjIxYmo0SVE4SzB4WFFVN3lhdklHaVdKZGthSXJsUTQ5N3ZZdjk3UjNYSzVHb2czLWV2M3l2SnBCTmNJNnFfUG1YMmpjUXZOVWl4eVBlRGkxSnlXZHZNWEdPWjBXVG5qOExNQnc4SEIzcHRHQU53Ykk?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-21T00:52:00.000Z",
-        "age_minutes": 8.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-e46a33a0307e",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T01:05:15.000Z",
-      "source_ts": "2026-12-21T00:55:22.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Crypto Briefing): Nvidia stock on track for a 2026 loss despite nearly doubling revenue",
-      "payload": {
-        "headline": "Nvidia stock on track for a 2026 loss despite nearly doubling revenue",
-        "publisher": "Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWmgxQ2tubTE3NFFDTXNuV0tYVU9xa3RzbWFnYVREOEJwWnRCR2pBcU9UMDJNa2JicDV3LTdJYjBEWXI3OWMwRFduY193S25zWUdaSDhheUpMUGpTd093bUIxZlFKek5GX3BhZHkwc2ZsTEwtaHpvd212amo?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T00:55:22.000Z",
-        "age_minutes": 9.9,
-        "held_position": false,
-        "market_confirmation": [
-          "NVDAUSDT 5m range 6.2x its 48-candle average",
-          "NVDAUSDT 5m volume 12.6x median"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-e3e62c172c30",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-21T01:10:15.000Z",
-      "source_ts": "2026-12-21T01:08:58.000Z",
-      "session": "closed",
-      "summary": "TSLA news (Pluang): Tesla shares fell 2%\u20133% five sessions after eac...",
-      "payload": {
-        "headline": "Tesla shares fell 2%\u20133% five sessions after eac...",
-        "publisher": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0thNDVKRUJ1V3FmTzAtdGJfMkhyVUR5TWNWNEpMSV84b3I1LS1ub3Z6UE9SUXBhdkNqcDZiU0lieXhBbVBIcGdualhrMGh3ZlVORFNzdXdmdHlUWWxSQkkwNG5KN0lXWndwdW5ibVNDZFJDYk9KTm81d0lnQVhZcWhVR3JRSnR0T3l0QVk4dTR0Vms?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-21T01:08:58.000Z",
-        "age_minutes": 1.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-cb1d637082ba",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T01:10:15.000Z",
-      "source_ts": "2026-12-21T01:08:57.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Pluang): Nvidia shares fell 28% in 2026 despite nearly d...",
-      "payload": {
-        "headline": "Nvidia shares fell 28% in 2026 despite nearly d...",
-        "publisher": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOG5LTUFSWWN5REUyQjlfNGtYQTZBUHIxVFVfUFFSZjluekJEeHBXd3BHRUpDR2FiRzBjV0RTTVJ0WGlkbmtaNmNTbTNtX1UxWVRTc1dMd0x5MmJFcVEzdFZCY050THdTOVg5MnltLW40S1J6NWJDYl9MQ3R5OGpGTHd2U05qZw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T01:08:57.000Z",
-        "age_minutes": 1.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-60bdc5a2d3a0",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T01:10:15.000Z",
-      "source_ts": "2026-12-21T01:06:35.000Z",
-      "session": "closed",
-      "summary": "NVDA news (\u5929\u4e0b\u96dc\u8a8c): Nvidia\u2019s Stock Has Halved. Three Overlooked Stories Reveal Its Real Vulnerability\uff5cIndustry\uff5c2026-12-21\uff5cweb only",
-      "payload": {
-        "headline": "Nvidia\u2019s Stock Has Halved. Three Overlooked Stories Reveal Its Real Vulnerability\uff5cIndustry\uff5c2026-12-21\uff5cweb only",
-        "publisher": "\u5929\u4e0b\u96dc\u8a8c",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BejJCaklJc1ptX1ZWcEViYmtPQ3VIbTZ2RjZHQ1ZPdHVLbWx5VGpoRjdRMF9FLWhjTlBzaldxd1ZjSHBmblVQR3dUZEhRel93aUlaSGsyd1l1UDBSYWItVjlRZFlLOTg?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T01:06:35.000Z",
-        "age_minutes": 3.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-GOOGLUSDT-e7ae7a760bfe",
-      "type": "news",
-      "symbol": "GOOGLUSDT",
-      "received_at": "2026-12-21T01:30:15.000Z",
-      "source_ts": "2026-12-21T01:21:15.000Z",
-      "session": "closed",
-      "summary": "GOOGL news (Seeking Alpha): Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
-      "payload": {
-        "headline": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
-        "publisher": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGJzMjVoSzZxYTg1RVJ2NmE3blZQNUtRNnpZT3N1V05saWRPWElrc2ZBQ3dmYVB3a25QSXg1ZF93aUdvdWFTLWZ0czJrMzZoRVZ1UDliMVVuSGstbWw2d2cyU0NZQmhacVNTLUMxTHVjTnE2dHZ6TElaOTJRZDRoQlNGWkNLd0FkYmpzcnRsNURFaEVNQm1IVGNSR0J3M1AtSjViY3BR?oc=5",
-        "feed": "google_news:GOOGLUSDT",
-        "published_at": "2026-12-21T01:21:15.000Z",
-        "age_minutes": 9.0,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-04e07e0c6390",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T01:35:15.000Z",
-      "source_ts": "2026-12-21T01:32:05.000Z",
-      "session": "closed",
-      "summary": "NVDA news (FXLeaders): Nvidia, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Controls",
-      "payload": {
-        "headline": "Nvidia, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Controls",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObEh3a2I4anZ0d190MF8tNDdUdjNfb1d3d1JMM0xTelFlMGJJc0hBWmwtLWFkTDFtelBVQlQwM2U3Q1ZOYVAyLThGWmpNTjZkUm9XMDJJR3djcG5iZGJwNWREYUpiazRCR1FaaV9LeThRbmlITGlYbkdod0ZaamJDdW9sQXFrODgxMUFiWFBiT2ozNG1NQVRmNDdISjJIMDNGUEpTTHNUVkRQUDhnempMX3dXcFJ5ampLeF90a1JXWWIweE1Sc1k4Z002WWU?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T01:32:05.000Z",
-        "age_minutes": 3.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-AAPLUSDT-f8c827f3bb9c",
-      "type": "news",
-      "symbol": "AAPLUSDT",
-      "received_at": "2026-12-21T01:50:15.000Z",
-      "source_ts": "2026-12-21T01:39:00.000Z",
-      "session": "closed",
-      "summary": "AAPL news (\uba38\ub2c8\ud22c\ub370\uc774): \"Monthly rent alone is 420 million won\"\u2026Nexon founder Kim Jung-joo's two daughters buy 'Apple Gangnam' building for 255 billion won",
-      "payload": {
-        "headline": "\"Monthly rent alone is 420 million won\"\u2026Nexon founder Kim Jung-joo's two daughters buy 'Apple Gangnam' building for 255 billion won",
-        "publisher": "\uba38\ub2c8\ud22c\ub370\uc774",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtRVlGLVJWelo3OF9CNXpFNVpyWnR5WDR1WHI4cEdLdnFTc3p4WjRCVVMwOGdueUhsemhzV1NVb2VnYjhzYk4xc3lTQnd2SzJnYW5xNWlZSGVKMXFBclNJV0ZjdXRaS3JwTVlz?oc=5",
-        "feed": "google_news:AAPLUSDT",
-        "published_at": "2026-12-21T01:39:00.000Z",
-        "age_minutes": 11.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AAPLUSDT-8a2a841579c6",
-      "type": "news",
-      "symbol": "AAPLUSDT",
-      "received_at": "2026-12-21T01:55:15.000Z",
-      "source_ts": "2026-12-21T01:47:00.000Z",
-      "session": "closed",
-      "summary": "AAPL news (www.bgr.com): Your Passengers Can Control The Music On Apple CarPlay - Here's How",
-      "payload": {
-        "headline": "Your Passengers Can Control The Music On Apple CarPlay - Here's How",
-        "publisher": "www.bgr.com",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lM3BkSjVVcy1CRk8zRHI2YU56NEo3RmV3RGI4a2FiSW9fOFNoRDdJTDZmS01FQWhhbVB4czEyMUJzRXE2NzBmaXRwa2NyTUt6ZVhtd0VESnFBNTYtTzhncFdTY2tLaFhHblJnSmZxNkdSVjJSZnlaOURSMTVMdw?oc=5",
-        "feed": "google_news:AAPLUSDT",
-        "published_at": "2026-12-21T01:47:00.000Z",
-        "age_minutes": 8.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-88ae874710a7",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:10:15.000Z",
-      "source_ts": "2026-12-21T02:03:06.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Benzinga): John Kennedy Expects Howard Lutnick Back on Hill Over Nvidia - NVIDIA (NASDAQ:NVDA)",
-      "payload": {
-        "headline": "John Kennedy Expects Howard Lutnick Back on Hill Over Nvidia - NVIDIA (NASDAQ:NVDA)",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbkE3MEdGOTdMVTZORW9fRm1ma2xoUG1DUVQxM0F4RG10RFk2MkRXa0szTzc0aFRwRG1peGRYMUJPU0dHY1NuRHhYUnVqUUFGZ05aa1RuWDFFbUtOc0drWDVUR0ZTdTRDSlhjVnBjc1U2NHJFWDJMSWhwYmFzUWppUE5hWm9OMF9mMUI0Y3JsSjJEWWM0bVNVN0UtWXU0UXdZMTViRFNLV1NMaDd6aFFPeWw4WlNubVI0Y0ZSY2R4dmxhYXFDMENIZQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:03:06.000Z",
-        "age_minutes": 7.2,
-        "held_position": false,
-        "market_confirmation": [
-          "NVDAUSDT +1.03% over 30m on the live venue"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-f803fa876ab9",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:10:15.000Z",
-      "source_ts": "2026-12-21T02:03:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (TheStreet): Nvidia stock faces an $80 billion question",
-      "payload": {
-        "headline": "Nvidia stock faces an $80 billion question",
-        "publisher": "TheStreet",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjlEbWJEZHp6VHNsaGV5LV9SdUZzVjBBYldFVlliaTJtNGxvT0J0LUJtZkhHTU5QWHFITWZadkFJdkJnakthV0UzNWFFZG1zc0UxcUpjSGVmTDJGRUhVRGpDVDA0NmswQVVhTDNTNzQ4LWc4RW9rSGJBNjRyaVRHWWFPRHZWOEZfek1uXw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:03:00.000Z",
-        "age_minutes": 7.3,
-        "held_position": false,
-        "market_confirmation": [
-          "NVDAUSDT +1.03% over 30m on the live venue"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AMZNUSDT-a951d32ad4c5",
-      "type": "news",
-      "symbol": "AMZNUSDT",
-      "received_at": "2026-12-21T02:15:15.000Z",
-      "source_ts": "2026-12-21T02:12:14.000Z",
-      "session": "closed",
-      "summary": "AMZN news (FXLeaders): Anthropic Stock ANT Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-      "payload": {
-        "headline": "Anthropic Stock ANT Surges Pre-Nasdaq 100 Debut as Amazon and Google Stakes Soar",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFlycllLcVdKRjNTSGtta1BwOXN5UmpoWGw4LVB6MDFQZ05JVUNWZWZEekN6MzZhbkJtNXdhTm9TMExFZmJVRVJNdmJaeEJvNDRhNm9PRFVPODFiTFlhNF92ZFNIVVNnaHVJc2tUY1VHYlltOS1aWktKM04yb3J6eTVWclVpM1BBT1dScXNQci11SURWMGhkc1RBeWdYMGFwM3Z4Rk1FdnVBRjNkZWROZHlKMXBCUWtMcXZVdWlMdUc?oc=5",
-        "feed": "google_news:AMZNUSDT",
-        "published_at": "2026-12-21T02:12:14.000Z",
-        "age_minutes": 3.0,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-a05c31d3c267",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:15:15.000Z",
-      "source_ts": "2026-12-21T02:11:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (The Motley Fool): Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-      "payload": {
-        "headline": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
-        "publisher": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUW5hb1M3aUswbXBSSUtaamxoTXdHYnJwbHFtTHNUTzVGMzdoTzlEMkRwa2JIeTdLUldmRENaY0ZmWFl2a2hmWE9hVG9VQWN6bjJ4enlDanJNMnBJbm5BWHpKM2F6ZzZ0X2dMeXhpZ0daNXB2NjlCWGtRRFRPQUMzalRIMWN1Z0hNNmw3SG0yTE5XaHN1S2hkOHBMNkxZX0hVZ2hRRVJUV3RBVXp5VWFVUDdWdzd4dw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:11:00.000Z",
-        "age_minutes": 4.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-70a3175bb30b",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:20:15.000Z",
-      "source_ts": "2026-12-21T02:10:13.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Benzinga): Jensen Huang, Nvidia Should Put \u2018American Security\u2019 Before Profits, Says Chuck Schumer As House Moves to",
-      "payload": {
-        "headline": "Jensen Huang, Nvidia Should Put \u2018American Security\u2019 Before Profits, Says Chuck Schumer As House Moves to",
-        "publisher": "Benzinga",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZWxTeWFiYjgzLVdibkJxLUVkZzR6VmR5QUdoR2VfM2hrQ0FLQnU2X1dTdERQUVFQekdqS2N1em9xWHhnWTRhdWs1bkxXY0ZXZXBpcU9hNjU3QUJVcVdIVFJQU0tMYmVsYU1vREdudUNTZ1c2RzdjMTJvTXlENjgwSHRHY2hkbHRwZHNRaWpVS3U0QQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:10:13.000Z",
-        "age_minutes": 10.0,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-204857520d46",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:40:15.000Z",
-      "source_ts": "2026-12-21T02:34:26.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Pluang): Nvidia has lost nearly half its value since ear...",
-      "payload": {
-        "headline": "Nvidia has lost nearly half its value since ear...",
-        "publisher": "Pluang",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUJYRGU2TTR4MHpBaEdISHY1c1FHRTVHY3htNTk2Yy12N0x1aEVDRGdjdHprY0xTVnRNX0JndTA1T1A4RjhDVHBPWGZCZzRUTXJ3QXEyVjVHWG0zdlVKbi1fTmJPMWk2Y2l1TjMzaHg3VTZQRHRpanliUFNDRUlUZUFKb3cxZlBTTWFUWmdR?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:34:26.000Z",
-        "age_minutes": 5.8,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-0765fbee1644",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:40:15.000Z",
-      "source_ts": "2026-12-21T02:23:44.000Z",
-      "session": "closed",
-      "summary": "NVDA news (DT Next): Market mover: Why Nvidia\u2019s troubles shake Wall Street, US",
-      "payload": {
-        "headline": "Market mover: Why Nvidia\u2019s troubles shake Wall Street, US",
-        "publisher": "DT Next",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOemkySnNheGQxUjZMd0d4SVhLSTM0b3dGOGdSdnJGRWlFSncycjZ3R2xKUFhFdlBfUmdIbkhYQTJIc2EtTDg2aldzMzd2TGgtdU1WamNMS1BOS002YmNXOFJ2aFhxV19CVnF5NlpnR2JJZW9mWENuTmxhdFY1R190WmRvSElFODDSAZQBQVVfeXFMTUp3ZVEtOWNZc0tYa2NVUmJYVXhraE1PSzJOMWQwSjcyek42ZW1qa3FCVnVSb2l2VlNoM0JOQ1pXcmxiWjkyYUtFLTRZRnhKbnFna3dybkdnaDQzTVZhNDhseTlabmhocU9PRGZRZExpTVRNem1CVUtXc1k2SkZLN3ctUkc1VjB3OFhRd0Z3S240WUhERg?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:23:44.000Z",
-        "age_minutes": 16.5,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-2b9cd22110ed",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:45:15.000Z",
-      "source_ts": "2026-12-21T02:41:44.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Seeking Alpha): Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
-      "payload": {
-        "headline": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
-        "publisher": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX203a2FMc3V6M0pURy1xUlQxY24wdkZESWdwWGRIWGt2c25Xc0RDc2Q5ZUdVNnhuZFBCcDN4TW5NOXZMMjJNZFJ2Sk9hUVdrME9VZlpoRGlFRGJtemZrNTVqQU54RS1BYW1ENTNaT2VCZld6T2ttODV6bkRmZkh0a05mTEhxUnNDMm9KZjZxQmNsY3JiNXYyd2phSjFpb0JzTUlXcUp0cS11eEZXNXYwVTNVbnMzdU0wYkZ3UXJaZnlOX25UZDVBbkhLY2Mwekk?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:41:44.000Z",
-        "age_minutes": 3.5,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-42ec9ca73e7d",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:45:15.000Z",
-      "source_ts": "2026-12-21T02:37:21.000Z",
-      "session": "closed",
-      "summary": "NVDA news (People Matters - HR News): Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres",
-      "payload": {
-        "headline": "Deloitte India launches NVIDIA-powered digital twin to help plan, operate AI data centres",
-        "publisher": "People Matters - HR News",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZDB3SzEwOGFNaWZEd2RXM2hSZ2FGekktSGVKdFNYTDFrMEtlai12TDUtdVJoa3QtMDVEeWViTDBWSGEwajF2Q0RzRk1UakY4amN6TXV6dEdkVVZ2S3Y3eFBaNG4ydEtzU2lQWTRuemt6VUEtbUxjU09sNkpxUkZzc3lRLTdVNGptSy1TQU1xR0JqSm1OczktSEphTFlCWmJpR0lWd2dqb2d1NTJNcDcwNjhoczN5MHgxdzJ4Z0ZLWXNySHFlc3JDeTVTeVhJWkE4eFRVeTBtTFYxNmJKUHlkUGxldw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:37:21.000Z",
-        "age_minutes": 7.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-ede2bde8151c",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:50:15.000Z",
-      "source_ts": "2026-12-21T02:46:04.000Z",
-      "session": "closed",
-      "summary": "NVDA news (NAI500): Nvidia Revenue Nearly Doubles but Stock Falls 28% \u2014 a 27-Year First",
-      "payload": {
-        "headline": "Nvidia Revenue Nearly Doubles but Stock Falls 28% \u2014 a 27-Year First",
-        "publisher": "NAI500",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQemE3ZXRtZXdVbnktdmRDeXNkeENhdnlhUmlKQmVpc0NNX2Iwd3pSVDliOExuM2pLVVF1Q0JwUkhSX2h2cl9QT2oxcmVHeVV5S1VjanJOaXl6cVJfSjhIR3BqblZjQ255U1dQSTdoT3VRY2R1R2hmdHlKTnBrbE1uRTEyZWdwTjktUDVlQ2J3Zk1fZG9jNEVOTFZ6MDVLQQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:46:04.000Z",
-        "age_minutes": 4.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-b8747d3750d5",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T02:55:15.000Z",
-      "source_ts": "2026-12-21T02:47:38.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Livemint): US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills \u2014 What it means for AI stocks?",
-      "payload": {
-        "headline": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills \u2014 What it means for AI stocks?",
-        "publisher": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQOXl2Q1diaGprQl9kRjhsSThFcWhKWUhhQlczaGNUOWhTMGpxZGJTbzdSbEprLWtQcHZMaFdQcVZKbjRweVM4TERzNjBtR0lVLVZHVFR2cGRTbFJXMEJpWEZrdS1wYXd0MnR2X1NVUU0zM0F5Q0Z4NVViZ1ZrZVdTaEtiMDY3bkRlT2Zvb3NDcGJNZ2dwX1lvNEEzY0VCY1JIdjA4LVF0bVRZUHZ2ckFsZnNxeGlndEREdkVQSk4zU2xWdGxRaUxId3Y4R0ZDU2RsVlBoeUZ1MTh3WEFTanpZaklZRkRnaGUydmtQVjhYRXdwcm1pX09aOG5nR2N0XzVaQ1ZiR2ZQSG0tZGp2YldfWdIBlgJBVV95cUxNYTJ3U0w5TG9wdmt1Qk1PcmhIbE5EX3lMQk1KNm1iOU51NXF4cUw1TlpaZk0xVjJTSExQYy1IMmd0U2xyQk1Tc0FpT3BaSmgtQk9JSm92cHdjYllSeHdTNFB4Q2FSU0RtX0FSeldBUmRYT29HMThscXJURHNPVVV5MHNOZ0ZoeHhJQ2c5NzRELVZkR0xfaGxLdUMtWVpsekFMVGVEbzJORXBOR0hycVJNRTJGYzFVbC1HbktSNjN0c3NuSTNXWUhHZndWVmZtMTJqSWlBampoZDFYOU9hVnM0SHJkZ2VXeHRKVGV1eHBOUUYwMzFPZkZnUmV1dGVpZV9SZlJwSlFVQXZVMTh0Y3l5UHY3d3BBdw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T02:47:38.000Z",
-        "age_minutes": 7.6,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-bb0ee4b2c214",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-21T03:05:15.000Z",
-      "source_ts": "2026-12-21T03:01:10.000Z",
-      "session": "closed",
-      "summary": "TSLA news (Financial Times): Letter: Why Tesla shareholders should fear a merger",
-      "payload": {
-        "headline": "Letter: Why Tesla shareholders should fear a merger",
-        "publisher": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCNlBpbG9ZYVZyME05MXVaODVXRnVubkY2bVhwbmU5TFEzckd4b2F1SUpvczJ4dEJhMXdDZlp5TnlXSUJMR1hSdjVfb0hCQnV5eUlkQ240a01vS01IbTJjWUdNWHgtd1NlVXRjS2dNY1M?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-21T03:01:10.000Z",
-        "age_minutes": 4.1,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-4533b35ce063",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T03:20:15.000Z",
-      "source_ts": "2026-12-21T03:10:01.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Simply Wall St): What Investors Got Wrong About NVIDIA (NVDA) Before The Drop",
-      "payload": {
-        "headline": "What Investors Got Wrong About NVIDIA (NVDA) Before The Drop",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdDJQNG9mS2pUTUtqd2RzM1UwRXVYRkdoMWdLSFd3dHBKbnFZZkFfTkFycFlKd2s3R2RvZkduSDRpZmdydlU0Q0ZYdF9DTEFUZ0lPYVJGN0g5dExFdUVsS3NEeVdKNHNBZTF6VWlabnhQSHZ4VHlzZVEyb05GaVpCQTNQTWtBUjF1TTNPb0Q0MThkbGhNWmlNNHNhTEdXOGxKQnFwcWZCRTF3dThPOEhvem9DdUZWWlV2N0Z3QW9sbjdRcGNRVUZPNtIBzgFBVV95cUxQZVB1bmd1TjZuS3hEWFdwTXNzbGxoaklGVU5zQVlJREhqNi16Zi1MdG9kNWdYMFV3M2lfQnNmM21aZ0ctQXFIaUJfS2Y1WkxjZWFQOHJhbVdabTI2TXFZdzdJVDNlWDMtdTFZWHhpcUFHV2VFbHRJMWIyeE9iMndRV3VSWnBFZVlGUmJkRGw4QWNlMGtkcnBzZ2dNeFh4MHZfSDBhcGREVnN6OWpiQk4tVWJpTUJ2MVhnT0NuNXRyS2NvUTB5eXpVX3N4dERuUQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:10:01.000Z",
-        "age_minutes": 10.2,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-METAUSDT-76e908442429",
-      "type": "news",
-      "symbol": "METAUSDT",
-      "received_at": "2026-12-21T03:25:15.000Z",
-      "source_ts": "2026-12-21T03:21:23.000Z",
-      "session": "closed",
-      "summary": "META news (\u5bcc\u9014\u725b\u725b): 2027: A New Trend in \"AI Trading\"! Morgan Stanley Bets Meta Will Halve Its Bond Issuance Size\u2014A Cash-Burning Frenzy Creates a Prime Opportunity to Snap Up AI Credit Bonds at the Bottom",
-      "payload": {
-        "headline": "2027: A New Trend in \"AI Trading\"! Morgan Stanley Bets Meta Will Halve Its Bond Issuance Size\u2014A Cash-Burning Frenzy Creates a Prime Opportunity to Snap Up AI Credit Bonds at the Bottom",
-        "publisher": "\u5bcc\u9014\u725b\u725b",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMnZRSVFrTWEtUVRwLWpXMUh1eHBnMk5uV1FUaU1uSkZPcEpRR2VqUXluc3FkMHdIX2JwUHRLaHplNFVsZUJDUkg1U3MteHFCU2JSNS1VdFpoVU1aVlZvTmpNTlJnVUM3R21nZGE2b01xSGd2LTE5S09hcHpiRnlhYzYxSFh2ay1WSVFkbUtyN1BUbEdBVmpDNQ?oc=5",
-        "feed": "google_news:METAUSDT",
-        "published_at": "2026-12-21T03:21:23.000Z",
-        "age_minutes": 3.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-66996575a2c3",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T03:25:15.000Z",
-      "source_ts": "2026-12-21T03:00:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Gotrade): Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18)",
-      "payload": {
-        "headline": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18)",
-        "publisher": "Gotrade",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE9XY1AxblNsNXpDWEd2X0duaHpWOVQzcVJGS1Baek56YThzMnpsOFg1cG1iZHhpeE1iMTN0ODBOZnMzWHBQeWRnT0w1aF91eG9tWndCcnd4ZVd4REdidVQ1Zm9DRjlIMmlMb25wenNFQnFQUHRpSGdod3RiaTByNA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:00:00.000Z",
-        "age_minutes": 25.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-9670b6cf35c3",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T03:35:15.000Z",
-      "source_ts": "2026-12-21T03:22:24.000Z",
-      "session": "closed",
-      "summary": "NVDA news (People Matters - HR News): Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy",
-      "payload": {
-        "headline": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy",
-        "publisher": "People Matters - HR News",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEpFOGZHeEFqR2hsMkl4SVFrV0EwcXRFYUVPaEJ1Ry1jQ21Xclc2ZTc3eVRWWmxxSFA2dW1ZbnBIRjZSMXBUOFpqdWF2Z0pBWUVyOXJ4WlJHaDJ1ZjFTa1B2TUc3MHBrRm5uMmpHdGtIcFhFano4ckxYdmxWUVpvck5leWVFVlNqNTFqMUNZNHQ3ZGU3aV9Nd3JYb3RNMHF0bXFyUWIybjEtWnVWYWxkcl9Ic0F6YU1mSFZnUW1HekpIaVRQNkhHTjlFN2VhRHpGY0xtcQ?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:22:24.000Z",
-        "age_minutes": 12.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-27d53f932279",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T03:50:15.000Z",
-      "source_ts": "2026-12-21T03:31:00.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Yahoo Finance): Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
-      "payload": {
-        "headline": "Nvidia\u2019s Chips Rental Model Could Offer \u2018Substantially More Attractive Economics,\u2019 Bernstein Says \u2013 As AI Export Rules Face House Test On Monday",
-        "publisher": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVBxVW5GUEdFQnBkTnZldjVHVjRrZUVKRmJZOU1EOF85ZE1kZW81T2xna3ducTRObXdiMm5zLWJiU3pPNkFPckJuY1M1NjdXOXJZZTBsV2JBT0ttTkF3OXNjZklPVDNVaDFibUJscFcxQlROWjFBLTRRM1M5dWl3NnZRb3V1UHdTVjgzNE41T2ZFUjc2SzVmNzJ3NA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:31:00.000Z",
-        "age_minutes": 19.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-742c1576b09e",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T03:55:15.000Z",
-      "source_ts": "2026-12-21T03:51:34.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Phemex): Nvidia vs Broadcom: Same $9.31 EPS, Different Valuations",
-      "payload": {
-        "headline": "Nvidia vs Broadcom: Same $9.31 EPS, Different Valuations",
-        "publisher": "Phemex",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5McHJWOEtzNGJDUnFpb3Q3ZVozNWp5UndXUkgtc2hPYXNpY1RRY1dPTno1bUNMd0g1V1BFaV9kUzJld0Rwbjc1RV9nMXVoMGF3MW95UEdkcmFyS24yVFlLdzlhVXZkZjVTT0pkbWFkVlRXZVdr?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:51:34.000Z",
-        "age_minutes": 3.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-d0209d757a03",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T04:00:15.000Z",
-      "source_ts": "2026-12-21T03:57:31.000Z",
-      "session": "closed",
-      "summary": "NVDA news (FXLeaders): Nvidia NVDA, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Controls",
-      "payload": {
-        "headline": "Nvidia NVDA, AMD and TSMC Stock Face New China Export Risks as US Senate Advances Chip Controls",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ00zTUhmYTFGS21WcVYwWkEzT2J4NGN4M0JJY05fQ3RuMHQzbVVRRy1rVmRCRDdYVnF5dzliZllndDVCNVlzOEhEcUljbGtoVUZCN2d1ZDhvOTluWUNwT1dBVVp1V3BqX1ZURjMyZU1CNmFVNzZNNXZ5YTJuV0hGVkR0RHhobzVHcHZzb0pQZl9LQXZ3QmxRTi1JclJnNW96NmRGSXBSdmpOaWlENXdqSFFZRTF3N2ZSQVl1V1ZtUFFmX3NoUkpDbmlTdW41cE1wZDZr?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T03:57:31.000Z",
-        "age_minutes": 2.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-METAUSDT-01cf6dba2b20",
-      "type": "news",
-      "symbol": "METAUSDT",
-      "received_at": "2026-12-21T04:15:15.000Z",
-      "source_ts": "2026-12-21T04:01:00.000Z",
-      "session": "closed",
-      "summary": "META news (TradingView): Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus",
-      "payload": {
-        "headline": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street \u2014 ANT, META, GOOGL, AMZN Stocks In Focus",
-        "publisher": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQkZNcVZoSklRVjNBNEtERVZlSTI2SS0wVjNJNVM5MTJTclgzeVJuSVQ0WVhLUDRRdjJycG9HU18wSHg5UDFnX2JkdGlaSnYwZ0ZfQndfYUxVVEp5UGZmWEVoYjBoTHJwdDNFSmdRNC1tZkxlMTA2d2lwUVZvRUcxZ0o4Y1Y1bkFWaFMzTnd0ZG0zal8yNEI5QVJETG1YTU5BN3JJLXpoWnJqNGZZUTBFR0JfWmJVSkEzRk4tQVRaQkE2dzUtU016MURMMjl4RG5yRHpfYjRnT0dXeWpQa3VMNVFQZlZ0RU81WDZPZDB5XzM5RS1YSjdDeXNRRUVMNWlfMXAzZ0o3cktONkVQeFp1NUpzcEo?oc=5",
-        "feed": "google_news:METAUSDT",
-        "published_at": "2026-12-21T04:01:00.000Z",
-        "age_minutes": 14.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-GOOGLUSDT-e94e121bd342",
-      "type": "news",
-      "symbol": "GOOGLUSDT",
-      "received_at": "2026-12-21T04:35:15.000Z",
-      "source_ts": "2026-12-21T04:24:50.000Z",
-      "session": "closed",
-      "summary": "GOOGL news (Simply Wall St): Why Is Alphabet (GOOGL) Tightening AI Access To Google Workspace?",
-      "payload": {
-        "headline": "Why Is Alphabet (GOOGL) Tightening AI Access To Google Workspace?",
-        "publisher": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0o4M3B4SGRiMkxleVpxSTcxLTBPaktUY3gyZzNXeVlTTjlISzJTNUpROUp6b0Fvc3dCem1ZSExCOVJEekt5ZHpsaEd5QS1NRkpneGFuaHItaXpsakdjTkFabk5WY01uemJfdy1zRU81YnhINXFRWVVLRVplTzdWZmsxd2tFNEVBVjBLbVFEdFV6MjlqcGQzWlhGbUVWZ0d6V2pjUTlZQ1lTVTNiOGxHcmhTN3RsaTNXajBFeXgzWjVkR2fSAcgBQVVfeXFMTkR4WXR1ZEFtRUFiSllLOVdVU1BrVFlMUENhZS1ZaUZibU1XZEtLZEoyWWJ3eEwxYzBrZTFtQTN0Q2tKNWh0aW1Ec2FBVndJZTUzZTF0dUwyU2x5VmVXSWlfZWJkbTJWa3dFLUpsaDU1NF9SYlVscjAzMHdwZVp1N0NGaFQ1STF3RmFmeDQzcm9idXdaRVVQY0NmY3ZXb3g3VC1tem9BeHpCOGpyeEN0NFhmQUJaNE4zZEJuWG1PLVJlWS1NRXFsNjE?oc=5",
-        "feed": "google_news:GOOGLUSDT",
-        "published_at": "2026-12-21T04:24:50.000Z",
-        "age_minutes": 10.4,
-        "held_position": false,
-        "market_confirmation": [
-          "GOOGLUSDT 5m volume 11.1x median"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-4644cbf86110",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T04:45:15.000Z",
-      "source_ts": "2026-12-21T04:40:06.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Livemint): NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-      "payload": {
-        "headline": "NVIDIA share price: AI stock jumps 12.50% after reinstatement of Jensen Huang as company CEO; will rally continue?",
-        "publisher": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYmlLT2pVVVMwU3k3a0JJbHpSTGczcWtRLWJNWmEyWjhjdVBzbDRUN1hjTTd0S3A2WEZ4Nm5rSDZJWF9XdndsdkpKMnlsNURzWU5FSldFRF9uclNYdEppMk5iZC1tMFRCM3YwODVDUDZFbTNpa05nVzBLWWpRVEV3bHBoRFZlZEVZYUMwVkktR04zR0pEQXJsSlhydXBGRnlTamVJaFBINUUyTUloYnlLczZWdmNrWVFiOF85ak02RUMySUc0aS1TVlRRQWFmQ2g2YmZ6SEItamRYektLSjVQbTVTUnhOMkRrenhibW9EcHdBcldPSHVlQlFfdk4tY25DMk0wNzBhVFJmX1lU0gGSAkFVX3lxTFBsY1hJVFp0QUpQRXJLQmpnVDVSM25oYXZBMHc0YmVacFVTQ1JYMDhxLXpsUGU1QXo4R1A5NU1KMnRsOWpHaXQ4TnZNWFZpN3pzZFBLOWMzbWtiUnZjV3NzemstUnkyd0lHT19jS1hZaU45WkhJLTBJSlAwZHpMTGF4cF9nYVdadnZJMS0tWVNKcVp3SnV2SEI1eW9IZmJTOEpNX2dQWUlDZU5vZW5iLUZId1ZodXc2SzBLYVJacm5ZWEJXMUJlbGRZcEk2cVpMQlVHaGFVNXlCOU1LTHlBeGd3UWxSNXR6UGh6VXdEckZMcTA0alFMY29ScVBOQndvODBtNVluczI3VncwcGZlUFl5eVE?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T04:40:06.000Z",
-        "age_minutes": 5.2,
-        "held_position": false,
-        "market_confirmation": [
-          "NVDAUSDT +1.02% over 30m on the live venue"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-TSLAUSDT-a331e35dc0ee",
-      "type": "news",
-      "symbol": "TSLAUSDT",
-      "received_at": "2026-12-21T04:55:15.000Z",
-      "source_ts": "2026-12-21T04:48:21.000Z",
-      "session": "closed",
-      "summary": "TSLA news (shattered.io): Tom Lee Calls Tesla a Granny Shot; Used S/X Up 6%",
-      "payload": {
-        "headline": "Tom Lee Calls Tesla a Granny Shot; Used S/X Up 6%",
-        "publisher": "shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2ZvWTdTSkwyUUtEbW5FZUtfZ3p5TXd3cVBXVUNlcnBJcW5YV0dGa1dOeGQ0TFlnRjVjWjN6YTItQ1MxaFFlUHRsdmU0QjhSOGt3b0d1WTJMLXBZbjdGcl8yV1YzVkQ0dm9RS2JjcU5LalBFMFgxQW9DVUpQMG5WbFFBNXFldlp5ZnF1bVlaT2Izc05QQUE?oc=5",
-        "feed": "google_news:TSLAUSDT",
-        "published_at": "2026-12-21T04:48:21.000Z",
-        "age_minutes": 6.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-AMZNUSDT-89301f22db81",
-      "type": "news",
-      "symbol": "AMZNUSDT",
-      "received_at": "2026-12-21T05:00:15.000Z",
-      "source_ts": "2026-12-21T04:57:38.000Z",
-      "session": "closed",
-      "summary": "AMZN news (FXLeaders): Anthropic Stock ANT Surges Pre-Nasdaq 100 Debut while Amazon and Google Stakes Soar",
-      "payload": {
-        "headline": "Anthropic Stock ANT Surges Pre-Nasdaq 100 Debut while Amazon and Google Stakes Soar",
-        "publisher": "FXLeaders",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGdwSVJXdEZySFprc2xnWU1yLU9OLWRoNldTdjlZSHZxYlJacHJWaTJhX3BoUVpxX1VoYlVUMlQ3WjBRdDVnZnpTOE5ONzQ3Q0poWHVZekpSbVpxay1iTnhweXVsSWhhQjk3WDhwdEdzZUNobmhSNi1aQXYzMWJ4R0VJR21pdlgxeTQ0dE9wZmF3d1pQLVo0RE90eHlBYm42ZTg3cUw1a1hPOFZqSDRnS3hJOGVfcGRLZC1DMVBlVndpNEs1?oc=5",
-        "feed": "google_news:AMZNUSDT",
-        "published_at": "2026-12-21T04:57:38.000Z",
-        "age_minutes": 2.6,
-        "held_position": false,
-        "market_confirmation": [
-          "AMZNUSDT 5m volume 30.8x median"
-        ],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-25a3888519e3",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T05:10:15.000Z",
-      "source_ts": "2026-12-21T05:07:56.000Z",
-      "session": "closed",
-      "summary": "NVDA news (Investing.com Canada): Form 4 NVIDIA Corporation For: 21 December By Investing.com",
-      "payload": {
-        "headline": "Form 4 NVIDIA Corporation For: 21 December By Investing.com",
-        "publisher": "Investing.com Canada",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2VCT0NvTEliaG1Ob2ZnanlXd2t3YnJKRVF3cjFqR29rMmU0Yk1mcG1XYUdsc2VfcnhaYjhJYXlvOVBQVTN5Q3g1MkhNVXdjT2VVSU1Wa1lIbF9FakxUMUFIOFpwSWVZMVNVSXRaaE1mbWY4aGN2anBhRFEwUmtwRXlwbWFKb0wzMVJHZmUwT3FYUUw4WTB0ZlVJQ0RXMU9GMkRReA?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T05:07:56.000Z",
-        "age_minutes": 2.3,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": true
-      }
-    },
-    {
-      "id": "evt-news-NVDAUSDT-843c3cdf84f6",
-      "type": "news",
-      "symbol": "NVDAUSDT",
-      "received_at": "2026-12-21T05:20:15.000Z",
-      "source_ts": "2026-12-21T05:13:19.000Z",
-      "session": "closed",
-      "summary": "NVDA news (marketscreener.com): Shares climb in Asia, traders wary on Nvidia, inflation",
-      "payload": {
-        "headline": "Shares climb in Asia, traders wary on Nvidia, inflation",
-        "publisher": "marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazJlNkE0Mnd4OGFqclVubEJtc21vcTVYMW96VS04TWJMalEzMDRNUU9ZTHF2d0ctdGRDWEEyODlpNGdSeXZxTlVIckthRkhtZldBME5ta0txSXRrb2lfZW9UYmJoSng3S3o5bFRSNEsxbUxLaW92emVfMEZLYVotZkRqZFdvSGVmZzJ5ZURjR25xbXJaemhSaTZLdmFhcjN2QnlXb0VRb1Vpdw?oc=5",
-        "feed": "google_news:NVDAUSDT",
-        "published_at": "2026-12-21T05:13:19.000Z",
-        "age_minutes": 6.9,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    },
-    {
-      "id": "evt-news-AAPLUSDT-282712034083",
-      "type": "news",
-      "symbol": "AAPLUSDT",
-      "received_at": "2026-12-21T05:20:15.000Z",
-      "source_ts": "2026-12-21T05:12:33.000Z",
-      "session": "closed",
-      "summary": "AAPL news (NewsBytes): Ever wanted Apple Store display stand? This website sells them",
-      "payload": {
-        "headline": "Ever wanted Apple Store display stand? This website sells them",
-        "publisher": "NewsBytes",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDdkQjhVSG5HZ2Y3UUZkdEV3UWV5M1pRNTUxQkJvdzRJa2Y0OUlWNU8ya0lyOS0yandCampqZDNXMWRNcnRlT0dId3BTZlJCQW9RSThBMUxZNjJHSXd5czJVdllMQ0dCcUxsbjJKVHZfcWNlczNGNGNSMnJxWEQzZS1jZHNDOEhWZ3ZpYzB4TGNZNFVDbVpYVWU5QWdmN2d3Slg3a3M5TnlMc052RWc?oc=5",
-        "feed": "google_news:AAPLUSDT",
-        "published_at": "2026-12-21T05:12:33.000Z",
-        "age_minutes": 7.7,
-        "held_position": false,
-        "market_confirmation": [],
-        "wakes_model": false
-      }
-    }
-  ]
+  "news_pending": []
 }
