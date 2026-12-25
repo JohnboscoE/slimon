@@ -1,6 +1,6 @@
 {
   "risk": {
-    "consecutive_losses": 1,
+    "consecutive_losses": 2,
     "last_trade_at": {
       "NDX100USDT": "2026-12-17T11:50:15.000Z",
       "TSLAUSDT": "2026-12-15T11:00:15.000Z",
@@ -20,26 +20,12 @@
   },
   "llm_budget": {
     "day": "2026-12-25",
-    "calls": 5,
+    "calls": 7,
     "cost_usd": 0.0,
     "calls_closed": 8
   },
-  "positions_last_tick": {
-    "NVDAUSDT": {
-      "side": "long",
-      "qty": 10.56
-    }
-  },
+  "positions_last_tick": {},
   "recent_closed": [
-    {
-      "symbol": "NVDAUSDT",
-      "side": "long",
-      "pnl": -36.52338677,
-      "pnl_source": "position_history",
-      "closed_by": "agent",
-      "reason": "model_decision",
-      "detected_at": "2026-12-21T14:45:15.000Z"
-    },
     {
       "symbol": "METAUSDT",
       "side": "long",
@@ -66,48 +52,52 @@
       "closed_by": "agent",
       "reason": "model_decision",
       "detected_at": "2026-12-24T14:25:15.000Z"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "side": "long",
+      "pnl": -11.89372547,
+      "pnl_source": "position_history",
+      "closed_by": "agent",
+      "reason": "model_decision",
+      "detected_at": "2026-12-25T09:05:15.000Z"
     }
   ],
-  "last_session": "closed",
-  "position_reviews": {
-    "NVDAUSDT": {
-      "last_at": "2026-12-25T02:40:15.000Z",
-      "band": 0
-    }
-  },
+  "last_session": "pre",
+  "position_reviews": {},
   "event_last": {
-    "volume_spike|METAUSDT": "2026-12-25T04:00:15.000Z",
-    "range_expansion|AMZNUSDT": "2026-12-25T04:10:15.000Z",
-    "volume_spike|AMZNUSDT": "2026-12-25T04:20:15.000Z",
-    "volume_spike|GOOGLUSDT": "2026-12-25T03:30:15.000Z",
+    "volume_spike|METAUSDT": "2026-12-25T08:25:15.000Z",
+    "range_expansion|AMZNUSDT": "2026-12-25T07:25:15.000Z",
+    "volume_spike|AMZNUSDT": "2026-12-25T08:50:15.000Z",
+    "volume_spike|GOOGLUSDT": "2026-12-25T08:10:15.000Z",
     "us_regular_open|None": "2026-12-24T14:30:15.000Z",
     "price_move|MSTRUSDT": "2026-12-24T22:25:15.000Z",
     "price_move|CRCLUSDT": "2026-12-24T22:30:15.000Z",
     "us_regular_close|None": "2026-12-24T21:00:15.000Z",
-    "volume_spike|SP500USDT": "2026-12-25T04:15:15.000Z",
-    "volume_spike|MSTRUSDT": "2026-12-25T02:50:15.000Z",
-    "volume_spike|HOODUSDT": "2026-12-25T04:15:15.000Z",
-    "volume_spike|COINUSDT": "2026-12-25T02:50:15.000Z",
+    "volume_spike|SP500USDT": "2026-12-25T08:50:15.000Z",
+    "volume_spike|MSTRUSDT": "2026-12-25T07:55:15.000Z",
+    "volume_spike|HOODUSDT": "2026-12-25T08:35:15.000Z",
+    "volume_spike|COINUSDT": "2026-12-25T08:35:15.000Z",
     "price_move|HOODUSDT": "2026-12-24T14:35:15.000Z",
-    "range_expansion|HOODUSDT": "2026-12-24T22:20:15.000Z",
-    "range_expansion|GOOGLUSDT": "2026-12-24T22:15:15.000Z",
-    "range_expansion|SP500USDT": "2026-12-25T02:45:15.000Z",
-    "volume_spike|TSLAUSDT": "2026-12-25T03:20:15.000Z",
-    "range_expansion|AAPLUSDT": "2026-12-25T03:35:15.000Z",
-    "volume_spike|AAPLUSDT": "2026-12-25T04:30:15.000Z",
+    "range_expansion|HOODUSDT": "2026-12-25T07:30:15.000Z",
+    "range_expansion|GOOGLUSDT": "2026-12-25T07:25:15.000Z",
+    "range_expansion|SP500USDT": "2026-12-25T08:40:15.000Z",
+    "volume_spike|TSLAUSDT": "2026-12-25T07:55:15.000Z",
+    "range_expansion|AAPLUSDT": "2026-12-25T07:50:15.000Z",
+    "volume_spike|AAPLUSDT": "2026-12-25T07:50:15.000Z",
     "price_move|GOOGLUSDT": "2026-12-21T16:20:15.000Z",
-    "volume_spike|CRCLUSDT": "2026-12-25T03:25:15.000Z",
-    "range_expansion|NDX100USDT": "2026-12-25T03:25:15.000Z",
-    "volume_spike|NDX100USDT": "2026-12-25T04:10:15.000Z",
-    "volume_spike|NVDAUSDT": "2026-12-25T02:40:15.000Z",
-    "range_expansion|METAUSDT": "2026-12-25T03:50:15.000Z",
-    "range_expansion|TSLAUSDT": "2026-12-24T22:05:15.000Z",
+    "volume_spike|CRCLUSDT": "2026-12-25T08:20:15.000Z",
+    "range_expansion|NDX100USDT": "2026-12-25T07:30:15.000Z",
+    "volume_spike|NDX100USDT": "2026-12-25T08:50:15.000Z",
+    "volume_spike|NVDAUSDT": "2026-12-25T09:00:15.000Z",
+    "range_expansion|METAUSDT": "2026-12-25T09:00:15.000Z",
+    "range_expansion|TSLAUSDT": "2026-12-25T07:30:15.000Z",
     "price_move|COINUSDT": "2026-12-24T22:30:15.000Z",
-    "range_expansion|NVDAUSDT": "2026-12-23T20:55:15.000Z",
-    "range_expansion|COINUSDT": "2026-12-24T22:25:15.000Z",
-    "range_expansion|CRCLUSDT": "2026-12-24T22:25:15.000Z",
+    "range_expansion|NVDAUSDT": "2026-12-25T07:30:15.000Z",
+    "range_expansion|COINUSDT": "2026-12-25T07:30:15.000Z",
+    "range_expansion|CRCLUSDT": "2026-12-25T07:30:15.000Z",
     "price_move|METAUSDT": "2026-12-24T22:40:15.000Z",
-    "range_expansion|MSTRUSDT": "2026-12-24T22:25:15.000Z",
+    "range_expansion|MSTRUSDT": "2026-12-25T07:30:15.000Z",
     "price_move|TSLAUSDT": "2026-12-24T15:00:15.000Z",
     "price_move|AMZNUSDT": "2026-12-18T15:10:15.000Z",
     "position_review|SP500USDT": "2026-11-18T09:50:15.000Z",
@@ -117,31 +107,13 @@
     "price_move|AAPLUSDT": "2026-12-21T15:00:15.000Z",
     "position_review|AAPLUSDT": "2026-11-14T16:55:15.000Z",
     "position_review|TSLAUSDT": "2026-12-15T23:30:15.000Z",
-    "position_review|NVDAUSDT": "2026-12-25T02:40:15.000Z",
+    "position_review|NVDAUSDT": "2026-12-25T06:40:15.000Z",
     "position_review|GOOGLUSDT": "2026-12-11T23:40:15.000Z",
     "price_move|NDX100USDT": "2026-12-14T16:50:15.000Z",
     "position_review|AMZNUSDT": "2026-11-24T07:20:15.000Z",
     "price_move|SP500USDT": "2026-12-09T21:00:15.000Z"
   },
   "recent_decisions": [
-    {
-      "tick_id": "20261225T022015",
-      "action": "NO_TRADE",
-      "instrument": "NVDAUSDT",
-      "confidence": 0.9,
-      "verdict": "NO_ACTION",
-      "veto_reasons": [],
-      "execution_status": null
-    },
-    {
-      "tick_id": "20261225T024015",
-      "action": "NO_TRADE",
-      "instrument": "NVDAUSDT",
-      "confidence": 0.85,
-      "verdict": "NO_ACTION",
-      "veto_reasons": [],
-      "execution_status": null
-    },
     {
       "tick_id": "20261225T024515",
       "action": "NO_TRADE",
@@ -159,30 +131,30 @@
       "verdict": "NO_ACTION",
       "veto_reasons": [],
       "execution_status": null
+    },
+    {
+      "tick_id": "20261225T090015",
+      "action": "CLOSE",
+      "instrument": "NVDAUSDT",
+      "confidence": 0.82,
+      "verdict": "PASS",
+      "veto_reasons": [],
+      "execution_status": "filled"
+    },
+    {
+      "tick_id": "20261225T092015",
+      "action": "NO_TRADE",
+      "instrument": "NVDAUSDT",
+      "confidence": 0.9,
+      "verdict": "NO_ACTION",
+      "veto_reasons": [],
+      "execution_status": null
     }
   ],
-  "last_log_commit_at": "2026-12-25T03:50:18.367Z",
+  "last_log_commit_at": "2026-12-25T09:00:26.139Z",
   "closes_sent": {},
   "macro_fired": [],
   "news_seen": [
-    "3996fba7cee2",
-    "620f57d9f57c",
-    "656e47533df3",
-    "b85a8d33efa0",
-    "a4abada7c840",
-    "682e8f975562",
-    "d34f27c98984",
-    "c3283f6e2ee7",
-    "a2d1751826fc",
-    "9a70bf6e1ea1",
-    "f2838c353b41",
-    "e6fbb5391c5c",
-    "58984b51d919",
-    "6d8da6ac83ba",
-    "a23d0289e7cd",
-    "917048483cc2",
-    "011ce2649e3b",
-    "29950ff063f6",
     "089a315e15c2",
     "3f29b798f0d8",
     "f623e47e5be6",
@@ -964,10 +936,29 @@
     "f5de9be72828",
     "c139267b5d2f",
     "39c8a0c2420e",
-    "8c8aa176e2cf"
+    "8c8aa176e2cf",
+    "5763d6e6b6b3",
+    "8269b914ae38",
+    "699a77908f5d",
+    "57e30ae9e2b6",
+    "7fbc45154e8c",
+    "9661ac784bd2",
+    "542014e7ad09",
+    "89d2dc60b589",
+    "9e2ba94a003c",
+    "cd29f2b1ed3e",
+    "dddc5b4f810f",
+    "5017a732cb16",
+    "89a91a5439cd",
+    "9a1ef05b38b5",
+    "2b1d0ad904f8",
+    "32d3ef1895bd",
+    "e3eef1cade6e",
+    "e62fa730b717"
   ],
   "news_wakes": [
-    "2026-12-25T04:15:15.000155+00:00"
+    "2026-12-25T08:45:15.000118+00:00",
+    "2026-12-25T09:20:15.000119+00:00"
   ],
   "news_pending": []
 }
