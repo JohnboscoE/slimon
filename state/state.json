@@ -20,7 +20,7 @@
   },
   "llm_budget": {
     "day": "2026-12-26",
-    "calls": 3,
+    "calls": 5,
     "cost_usd": 0.0,
     "calls_closed": 0
   },
@@ -63,41 +63,41 @@
       "detected_at": "2026-12-25T09:05:15.000Z"
     }
   ],
-  "last_session": "post",
+  "last_session": "closed",
   "position_reviews": {},
   "event_last": {
-    "volume_spike|METAUSDT": "2026-12-26T00:30:15.000Z",
-    "range_expansion|AMZNUSDT": "2026-12-25T20:50:15.000Z",
-    "volume_spike|AMZNUSDT": "2026-12-26T00:05:15.000Z",
-    "volume_spike|GOOGLUSDT": "2026-12-26T00:05:15.000Z",
+    "volume_spike|METAUSDT": "2026-12-26T05:30:15.000Z",
+    "range_expansion|AMZNUSDT": "2026-12-26T04:00:15.000Z",
+    "volume_spike|AMZNUSDT": "2026-12-26T05:25:15.000Z",
+    "volume_spike|GOOGLUSDT": "2026-12-26T05:20:15.000Z",
     "us_regular_open|None": "2026-12-25T14:30:15.000Z",
-    "price_move|MSTRUSDT": "2026-12-25T21:40:15.000Z",
+    "price_move|MSTRUSDT": "2026-12-26T04:10:15.000Z",
     "price_move|CRCLUSDT": "2026-12-25T13:10:15.000Z",
     "us_regular_close|None": "2026-12-25T21:00:15.000Z",
-    "volume_spike|SP500USDT": "2026-12-25T22:50:15.000Z",
-    "volume_spike|MSTRUSDT": "2026-12-25T23:45:15.000Z",
-    "volume_spike|HOODUSDT": "2026-12-25T23:45:15.000Z",
-    "volume_spike|COINUSDT": "2026-12-25T22:05:15.000Z",
+    "volume_spike|SP500USDT": "2026-12-26T04:50:15.000Z",
+    "volume_spike|MSTRUSDT": "2026-12-26T04:00:15.000Z",
+    "volume_spike|HOODUSDT": "2026-12-26T05:25:15.000Z",
+    "volume_spike|COINUSDT": "2026-12-26T04:00:15.000Z",
     "price_move|HOODUSDT": "2026-12-25T13:25:15.000Z",
-    "range_expansion|HOODUSDT": "2026-12-25T22:05:15.000Z",
-    "range_expansion|GOOGLUSDT": "2026-12-25T22:05:15.000Z",
-    "range_expansion|SP500USDT": "2026-12-26T00:15:15.000Z",
-    "volume_spike|TSLAUSDT": "2026-12-26T00:30:15.000Z",
-    "range_expansion|AAPLUSDT": "2026-12-25T22:05:15.000Z",
-    "volume_spike|AAPLUSDT": "2026-12-25T23:15:15.000Z",
+    "range_expansion|HOODUSDT": "2026-12-26T04:00:15.000Z",
+    "range_expansion|GOOGLUSDT": "2026-12-26T04:00:15.000Z",
+    "range_expansion|SP500USDT": "2026-12-26T03:45:15.000Z",
+    "volume_spike|TSLAUSDT": "2026-12-26T05:00:15.000Z",
+    "range_expansion|AAPLUSDT": "2026-12-26T04:00:15.000Z",
+    "volume_spike|AAPLUSDT": "2026-12-26T04:30:15.000Z",
     "price_move|GOOGLUSDT": "2026-12-21T16:20:15.000Z",
-    "volume_spike|CRCLUSDT": "2026-12-25T23:45:15.000Z",
-    "range_expansion|NDX100USDT": "2026-12-25T22:05:15.000Z",
-    "volume_spike|NDX100USDT": "2026-12-26T00:15:15.000Z",
-    "volume_spike|NVDAUSDT": "2026-12-25T23:05:15.000Z",
-    "range_expansion|METAUSDT": "2026-12-25T22:10:15.000Z",
-    "range_expansion|TSLAUSDT": "2026-12-25T22:05:15.000Z",
+    "volume_spike|CRCLUSDT": "2026-12-26T03:50:15.000Z",
+    "range_expansion|NDX100USDT": "2026-12-26T05:15:15.000Z",
+    "volume_spike|NDX100USDT": "2026-12-26T05:20:15.000Z",
+    "volume_spike|NVDAUSDT": "2026-12-26T04:00:15.000Z",
+    "range_expansion|METAUSDT": "2026-12-26T04:00:15.000Z",
+    "range_expansion|TSLAUSDT": "2026-12-26T05:00:15.000Z",
     "price_move|COINUSDT": "2026-12-25T22:25:15.000Z",
-    "range_expansion|NVDAUSDT": "2026-12-25T22:15:15.000Z",
+    "range_expansion|NVDAUSDT": "2026-12-26T04:00:15.000Z",
     "range_expansion|COINUSDT": "2026-12-25T22:05:15.000Z",
-    "range_expansion|CRCLUSDT": "2026-12-25T22:05:15.000Z",
+    "range_expansion|CRCLUSDT": "2026-12-26T04:00:15.000Z",
     "price_move|METAUSDT": "2026-12-24T22:40:15.000Z",
-    "range_expansion|MSTRUSDT": "2026-12-25T22:05:15.000Z",
+    "range_expansion|MSTRUSDT": "2026-12-26T04:00:15.000Z",
     "price_move|TSLAUSDT": "2026-12-24T15:00:15.000Z",
     "price_move|AMZNUSDT": "2026-12-18T15:10:15.000Z",
     "position_review|SP500USDT": "2026-11-18T09:50:15.000Z",
@@ -115,24 +115,6 @@
   },
   "recent_decisions": [
     {
-      "tick_id": "20261225T171515",
-      "action": "NO_TRADE",
-      "instrument": ":none:",
-      "confidence": 0.95,
-      "verdict": "NO_ACTION",
-      "veto_reasons": [],
-      "execution_status": null
-    },
-    {
-      "tick_id": "20261226T000515",
-      "action": "NO_TRADE",
-      "instrument": ":none:",
-      "confidence": 0.95,
-      "verdict": "NO_ACTION",
-      "veto_reasons": [],
-      "execution_status": null
-    },
-    {
       "tick_id": "20261226T001515",
       "action": "NO_TRADE",
       "instrument": ":none:",
@@ -149,25 +131,30 @@
       "verdict": "NO_ACTION",
       "veto_reasons": [],
       "execution_status": null
+    },
+    {
+      "tick_id": "20261226T004515",
+      "action": "NO_TRADE",
+      "instrument": "NVDAUSDT",
+      "confidence": 0.95,
+      "verdict": "NO_ACTION",
+      "veto_reasons": [],
+      "execution_status": null
+    },
+    {
+      "tick_id": "20261226T005015",
+      "action": "NO_TRADE",
+      "instrument": ":none:",
+      "confidence": 0.95,
+      "verdict": "NO_ACTION",
+      "veto_reasons": [],
+      "execution_status": null
     }
   ],
-  "last_log_commit_at": "2026-12-25T23:55:18.781Z",
+  "last_log_commit_at": "2026-12-26T05:05:18.352Z",
   "closes_sent": {},
   "macro_fired": [],
   "news_seen": [
-    "350ad742a511",
-    "45b6ec6a8cff",
-    "ef5170802d9c",
-    "83157f56a9c0",
-    "f3ce5f650123",
-    "75f5e38263e3",
-    "13402521f63a",
-    "c68860d1d405",
-    "45298deb4e49",
-    "eb15bcc959fd",
-    "8a329ae5839b",
-    "c33aef2e8e79",
-    "162d348ccbc0",
     "7baca46b18d8",
     "7b3cff1c3673",
     "3d13fef37441",
@@ -954,11 +941,267 @@
     "8e9fdad233e8",
     "97262e7c97d2",
     "0b7a02b237c1",
-    "85b5af336cf8"
+    "85b5af336cf8",
+    "04a60d64bed1",
+    "133dfc8cfbc6",
+    "b29b2201e086",
+    "ed542e091635",
+    "4677da019d9a",
+    "cf3626a01ff9",
+    "659fedbb89d9",
+    "23ddab8342ef",
+    "fa8f4f13790a",
+    "a9f73855452f",
+    "743b8bae96e0",
+    "e2067c5c1cd5",
+    "076fdc2c186f"
   ],
   "news_wakes": [
-    "2026-12-25T23:40:15.000113+00:00",
-    "2026-12-25T23:45:15.000122+00:00"
+    "2026-12-26T04:40:15.000123+00:00",
+    "2026-12-26T05:10:15.000117+00:00"
   ],
-  "news_pending": []
+  "news_pending": [
+    {
+      "id": "evt-news-NVDAUSDT-133dfc8cfbc6",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-26T01:10:15.000Z",
+      "source_ts": "2026-12-26T01:00:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (The Motley Fool): If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+      "payload": {
+        "headline": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDJaXzBxT0hndmJWdWVIWU1FUmZxRUZyNW1mcVRrZVhaNHZwLXVqenZIQWR3NFJ6cVUzUmZqZVNhYlB1bm9LTnBvaUpPVzBETXViRXhIT1JldHdidGwwRy1fUUU2aEZUZnR6b3NZSjJvekI3eWREaXVTTnhiZlhmZlFtQ0xCUUg4cEp2Zk5qQzBPb1drS3p6N3JqbzlzZ09reGxNY2R3dXQzTDByc1NNTW1LeTNLNDVselZ6LXNXbFdsNGo3U3hwRlNrTlF1WkhCNF9yb09YVTBzbzlDdW1V?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-26T01:00:00.000Z",
+        "age_minutes": 10.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-b29b2201e086",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-26T01:30:15.000Z",
+      "source_ts": "2026-12-26T01:09:52.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Simply Wall St): 3 AI Infrastructure Stocks for Investors Watching Nvidia\u2019s Shift to Rented Compute",
+      "payload": {
+        "headline": "3 AI Infrastructure Stocks for Investors Watching Nvidia\u2019s Shift to Rented Compute",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb3RqVk1IaS1teDRXSHMyVEZsaWZMbFNRNlNFZ2lGTF81TzhLZWtsNDY0Y0l5cUJrYjlxTjNRZVRZMDNDaDZheUJ6Zm5qODZjbjBIcFkxLUcySGhUQlE1dmx5YjBua2I0S0cwcEZPMldqVzlXTmp6Rlo5NU5aWGstdDRONkw3Z2hVbEZ5a0ctN2RCakJWUkhtTkF2OW9mejREMElBVkZhSFlQUTZBdGlzVElZSHF3bzRIX1llT21nU0MtSXNxRzRtYXhQazJOVURJblc0NGFnSdIB3AFBVV95cUxNU0dQNGViZ0xHX2JkS0NvRVJvUFFPaFlEelpLMGF1SUljaVdrU0U5VzdreWFYYnVDVE81a3hFTUZOM0hpcHhTLW9NWGJBS0NaWk5OSGszSktTZXp6M0NYdnhwMW4yTFdYNGVULWxYeXVaREdUTWMtcHdFeVFPWkpLZHJHMzRSWjVZMDBRbk9ZbDZyWHBsRVdMUkpDdUI5T3BKS052bE5ERlB6UlNqM1VGSDR5eG1nZmhHRnNpYkFvVmlsYkJVX0s1X01xX1hidVBYUjM5RDhhWXpMWElM?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-26T01:09:52.000Z",
+        "age_minutes": 20.4,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-ed542e091635",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-26T01:35:15.000Z",
+      "source_ts": "2026-12-26T01:06:00.000Z",
+      "session": "closed",
+      "summary": "NVDA news (Yahoo Finance): Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders",
+      "payload": {
+        "headline": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxvWkJObC1oaldNM0hXbkVxZVRhTXpwZ3BubWdCZGphRG1PUWN0NVFZd24wdEowVkFhakc3SVEyb1R4X25JNW9HbkZ3R2xNUHJrV3g2WHFZbjZsa2RILTVtYVlpeE9KSlB6cnFmTFBFbEpET2Zwd3FQUm04cFlfcll5NGN1dFlSekNYdUNfblJLRGpxcmpFX2dRYTEtd3Z3?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-26T01:06:00.000Z",
+        "age_minutes": 29.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-GOOGLUSDT-4677da019d9a",
+      "type": "news",
+      "symbol": "GOOGLUSDT",
+      "received_at": "2026-12-26T02:25:15.000Z",
+      "source_ts": "2026-12-26T02:05:00.000Z",
+      "session": "closed",
+      "summary": "GOOGL news (Yahoo Finance): Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+      "payload": {
+        "headline": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ01WczZidk9NSjZob1BzMHhXanM0cF9kU1FCSmlXZVV4blphWmZfM2ZtZzJVWkM3b1Bjc0tzMXdDeWYtS3hZQi15MTJFdzBLRFF5SldqU1RfZWNHT1lUdUpXeHRXUzRGVW1fMFQ3eWhIUDR6bl9wVnJES3hmS0JMSGJOTVFCOE1uYnF1LXdEZGtWdkE?oc=5",
+        "feed": "google_news:GOOGLUSDT",
+        "published_at": "2026-12-26T02:05:00.000Z",
+        "age_minutes": 20.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-cf3626a01ff9",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-26T02:30:15.000Z",
+      "source_ts": "2026-12-26T02:24:57.000Z",
+      "session": "closed",
+      "summary": "AAPL news (Nett Magazine Online): Apple's 1997 Near-death: The SKU Count That Saved It",
+      "payload": {
+        "headline": "Apple's 1997 Near-death: The SKU Count That Saved It",
+        "publisher": "Nett Magazine Online",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zVUlBNDE5eXRjcFA1d2YycXZjZ3VMMnBNc0V6MUJ2YlRrSkNETk8ybHF3UDdoSWtwQ1FkUW1DOEtDNjBQLVFPX2xRb2dpbzBmaDljRFBTNjBBVGhEOGZ2eG5DN1VsWEQwTXBraHFEUTNZSDdzSnc?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-26T02:24:57.000Z",
+        "age_minutes": 5.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-METAUSDT-659fedbb89d9",
+      "type": "news",
+      "symbol": "METAUSDT",
+      "received_at": "2026-12-26T03:55:15.000Z",
+      "source_ts": "2026-12-26T03:52:35.000Z",
+      "session": "closed",
+      "summary": "META news (shattered.io): Meta vs Tesla Valuation: 24.9x vs 431x P/E Gap",
+      "payload": {
+        "headline": "Meta vs Tesla Valuation: 24.9x vs 431x P/E Gap",
+        "publisher": "shattered.io",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Bd1dpd1M0NW5uSnREdlVJbUhSY29nRElBV3NPRU5QbDNGWVdpNjhFXzNzRTJRNmZHTlgxWWNraTZWYkpYV3d1TE80SjRtQ2ZlSTM4d0k3bVFqcmZvNEE2SmFSUk5MTFlpRmkxWjMtV1lVbUhnTVZBcnVB?oc=5",
+        "feed": "google_news:METAUSDT",
+        "published_at": "2026-12-26T03:52:35.000Z",
+        "age_minutes": 2.7,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-23ddab8342ef",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-26T04:40:15.000Z",
+      "source_ts": "2026-12-26T04:17:33.000Z",
+      "session": "closed",
+      "summary": "AAPL news (\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4): \u201cApple Came Out Ahead by Saving Money\u201d... Adjusting the Pace of AI Investment and Shareholder Returns Paid Off",
+      "payload": {
+        "headline": "\u201cApple Came Out Ahead by Saving Money\u201d... Adjusting the Pace of AI Investment and Shareholder Returns Paid Off",
+        "publisher": "\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FeFRNMmdVT3RvSGlZWDEycWZsTFR3TDdrVm9fNHp1MWdUUm1rWVNLR21RODNQeG9lSmZqQjB3U1l0SWkxQi1wREh5ek5hVUF5bVdzQ2l5dng?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-26T04:17:33.000Z",
+        "age_minutes": 22.7,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-NVDAUSDT-fa8f4f13790a",
+      "type": "news",
+      "symbol": "NVDAUSDT",
+      "received_at": "2026-12-26T05:10:15.000Z",
+      "source_ts": "2026-12-26T05:04:02.000Z",
+      "session": "closed",
+      "summary": "NVDA news (The Motley Fool): Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "payload": {
+        "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdDNjR1VZT2NJVHd0UlluZXhRZE1oUVR2QW9McUFPMzM3VjVXR0NvY2tQN0ZsUGpHQ3Y3bk9Nd0ZsS1drcm95VjVJc1Q0c1BLZDROXzA3V2tHbFN0eE4wUmp3cDdJNVBkOERkTHBEYnBiNkNOb1NPdElNTUs2VU5JT2J0emRWMThqaFVfQVZQdmF6NEdIbjBScUVDT2szcmxhQUlaMDE3SmFUbUFTemxlczE0elpDSEFHeXJWdldBLTVDU21TWGtySTk2bjZlY1NLYmVPUkl3dG5KMVAzWVJlVnBXLTNUbzd4MHc?oc=5",
+        "feed": "google_news:NVDAUSDT",
+        "published_at": "2026-12-26T05:04:02.000Z",
+        "age_minutes": 6.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-a9f73855452f",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-26T05:25:15.000Z",
+      "source_ts": "2026-12-26T05:13:22.000Z",
+      "session": "closed",
+      "summary": "AMZN news (Simply Wall St): 3 Stocks to Watch as Amazon Auto Sales Reshape Online Advertising",
+      "payload": {
+        "headline": "3 Stocks to Watch as Amazon Auto Sales Reshape Online Advertising",
+        "publisher": "Simply Wall St",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnFuaUlvOTg0WmxZZlJWVnd1ZXhpYUlEVi1YaGdVQkRaTXo0VWtXT21TZE53ckY4dGs3b3gtbjhCeWdIc0YxYXlCalc5cTlia1hXb0taRWpvTUU1NUtkdUNhR0xFMldmMFR4WWlHaERMNWM4cWVYOGp5ay11NWNNdXJwaUJmMjVSMWJOWExNQUFrcHNhWXJMcmZHdXpiZFJ3cllUaGlYdUlheXJrLWZnRGc1Ykd2RUlReTIwdWl30gHDAUFVX3lxTE1KVkhVMC1MZ3RMLUw1NVFTLVRta2tKdzVNZTA2ai1CXzBGQ1FnZzh2SWNNeWpNUVZ4RW95ZUVub3hQaFVOc21TaFA4V2Qxb25YTGQ5WFBSNTlvOHNBM0lHb2pIUWk2UVpjUEY0T1hHZ3RiYzFNcTViMnhjdkRHQ2ltOGVHZGg4SEV4TkpMYTZ3N3ljWHRERHUzcjJ3SVFmMDB3LVlWRDc1SlRBTXZvRXRfYTlvWFRLODdmWTJKRGJMWVF0NA?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-26T05:13:22.000Z",
+        "age_minutes": 11.9,
+        "held_position": false,
+        "market_confirmation": [
+          "AMZNUSDT 5m volume 17.4x median"
+        ],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-GOOGLUSDT-e2067c5c1cd5",
+      "type": "news",
+      "symbol": "GOOGLUSDT",
+      "received_at": "2026-12-26T05:30:15.000Z",
+      "source_ts": "2026-12-26T05:24:02.000Z",
+      "session": "closed",
+      "summary": "GOOGL news (The Motley Fool): Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+      "payload": {
+        "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+        "publisher": "The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVFaUUJ0UlBBc0pPUnV0bS1FMGRZdnkxcWtMOXlvOUk3NkxURXFja1FQXzVGbWVlZnhVNGk3T05rTUVBcUZEQUZwNlRSQ3lkck53eG1tci1CMDBacEg4MGs4Y3pJZGpPNmpTY2gxQ1ZsOEVGZHAxQ2c1U3hEcVB0TEw0M29QXzM4ZllkYnhtU0o5cW9xVFBOQ3Y5aE9OMTFQVUUtZVhCZTBCWmh0aGlTc1NNelAxZDBrUVN3ZFY1dHZyYU5IeFJxekQ0OE52UQ?oc=5",
+        "feed": "google_news:GOOGLUSDT",
+        "published_at": "2026-12-26T05:24:02.000Z",
+        "age_minutes": 6.2,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    },
+    {
+      "id": "evt-news-AMZNUSDT-743b8bae96e0",
+      "type": "news",
+      "symbol": "AMZNUSDT",
+      "received_at": "2026-12-26T05:30:15.000Z",
+      "source_ts": "2026-12-26T05:10:00.000Z",
+      "session": "closed",
+      "summary": "AMZN news (Yahoo Finance): Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+      "payload": {
+        "headline": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+        "publisher": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1aLWFSbEt4X28wQktsSkJaYlF0VGxlWG1mTko5SVo1WjBETFBBN002MHNDLS1PMVVHd2VIVFE4ZzdYaW0wMld6ckdfWFRpVlo4SjB3RS1yd1hHdmZheWpiZkh1NjNNcFBwSzUxaENBS1pkR2k5MF9FbHBkVnJuZFFJcEhhVTVVQ1pjZHZNaFF2TndrV090NUg2R001YVN6ZjF0ZklpRHJDUVREcDgw?oc=5",
+        "feed": "google_news:AMZNUSDT",
+        "published_at": "2026-12-26T05:10:00.000Z",
+        "age_minutes": 20.3,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": true
+      }
+    },
+    {
+      "id": "evt-news-AAPLUSDT-076fdc2c186f",
+      "type": "news",
+      "symbol": "AAPLUSDT",
+      "received_at": "2026-12-26T05:35:15.000Z",
+      "source_ts": "2026-12-26T05:24:13.000Z",
+      "session": "closed",
+      "summary": "AAPL news (\uc544\uc2dc\uc544\uacbd\uc81c): Apple Shares Rise 27% This Year... Thanks to \"Restraint in AI Investment\"",
+      "payload": {
+        "headline": "Apple Shares Rise 27% This Year... Thanks to \"Restraint in AI Investment\"",
+        "publisher": "\uc544\uc2dc\uc544\uacbd\uc81c",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUThFcV81VzlKaUNFRHJ5RUVZNTI3SkxpU0ZlRXFyajk3MUZzWG84c0FqaHFwSm5YVWt0d29JUzhHeEhKejNNbFBpYlMzOVR4S3pQMW9BRFozVlVKX3U3VHVNd1Q?oc=5",
+        "feed": "google_news:AAPLUSDT",
+        "published_at": "2026-12-26T05:24:13.000Z",
+        "age_minutes": 11.0,
+        "held_position": false,
+        "market_confirmation": [],
+        "wakes_model": false
+      }
+    }
+  ]
 }
